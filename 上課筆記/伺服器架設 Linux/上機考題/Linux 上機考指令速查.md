@@ -4,12 +4,12 @@
 
 每節的 IP、代號與路徑均為可執行範例，先看「替換提醒」，再貼需要的單行。迴圈和 EOF 區塊需完整貼上。驗證欄中的預期失敗測試也請單獨執行。Linux 的 root 登入密碼依課程規則保留，資料庫與 Samba 帳密則依題目設定。
 
-| 練習 | 題目 → 快查編號 |
-| --- | --- |
-| 練習 1 | 第 1 題網路 A1；第 2 題 UUID A2；第 3 題套件 A3；第 4 題校時 A4；第 5 題帳號與權限 A5；磁碟 A6；PATH A7；問題排程 A8；Swap A9；第 10 題 LAMP C1 |
-| 練習 2 | 第 1 題網路 A1；第 2 題 UUID A2；第 3 題校時 A4；第 4～5 題帳號與權限 A5；第 6 題磁碟 A6；第 7～9 題 NFS、Web、DB C2 |
-| 單項服務 | Apache B1、PHP B2、MariaDB B3、NFS B4、Samba B5、SELinux／SSH B6、Nginx B7、DNS B8、Podman B9、WordPress B10 |
-| 多服務變化 | 單機 LAMP C1、雙機 Web＋NFS C2、Samba＋Apache／NFS C3 |
+| 練習    | 題目 → 快查編號                                                                                                 |
+| ----- | --------------------------------------------------------------------------------------------------------- |
+| 練習 1  | 第 1 題網路 A1；第 2 題 UUID A2；第 3 題套件 A3；第 4 題校時 A4；第 5 題帳號與權限 A5；磁碟 A6；PATH A7；問題排程 A8；Swap A9；第 10 題 LAMP C1 |
+| 練習 2  | 第 1 題網路 A1；第 2 題 UUID A2；第 3 題校時 A4；第 4～5 題帳號與權限 A5；第 6 題磁碟 A6；第 7～9 題 NFS、Web、DB C2                      |
+| 單項服務  | Apache B1、PHP B2、MariaDB B3、NFS B4、Samba B5、SELinux／SSH B6、Nginx B7、DNS B8、Podman B9、WordPress B10        |
+| 多服務變化 | 單機 LAMP C1、雙機 Web＋NFS C2、Samba＋Apache／NFS C3                                                              |
 
 ## A｜單項題
 
