@@ -13,66 +13,50 @@
 
 ## A｜單項題
 
-### ==================== [網路] A1 查第二張網卡與連線名稱 ====================
+### ==================== [網路] A1 查第二張網卡 ====================
 
-用途：找出沒有 IPv4 的第二張網卡及其 NetworkManager 連線設定。
+用途：找出要用 nmtui 設定固定 IP 的第二張網卡。
 
 指令：
 
 ```bash
 ip -br addr
-nmcli device status
-```
-
-驗證是否成功：
-
-```bash
-nmcli -f NAME,DEVICE,AUTOCONNECT connection show
-```
-
-### ==================== [網路] A1 設定固定 IP（已有連線） ====================
-
-用途：在兩台各自設定第二張網卡，讓開機後仍可透過內網互通。
-
-指令：
-
-```bash
-nmcli connection modify 'Wired connection 2' ipv4.addresses 10.6.23.11/24 ipv4.method manual ipv4.gateway '' ipv4.never-default yes connection.autoconnect yes && nmcli connection up 'Wired connection 2'
 ```
 
 替換提醒：
 
-- ens224 -> 第二張網卡；Wired connection 2 -> 對應連線名稱。
-- 10.6.23.11/24 -> 練習 2 的 Server1，Server2 用 10.6.23.12/24；練習 1 用 192.168.23.11/24、192.168.23.12/24；23 換成代號。
-- 驗證的 IP 填對方地址；兩台都設定後再 ping。練習 2 按題目在 VMware 配置 NAT、Bridge，第一張網卡使用 DHCP。
+- ens224 -> 題目指定的第二張網卡，通常是尚未取得 IPv4 的那張；以 VM 的實際網卡名稱為準。
+
+驗證是否成功：
+
+```bash
+ip link show dev ens224
+```
+
+### ==================== [網路] A1 用 nmtui 設定固定 IP ====================
+
+用途：在兩台 VM 主控台各自用文字介面設定第二張網卡，讓開機後仍可透過內網互通。
+
+指令：
+
+```bash
+nmtui
+```
+
+替換提醒：
+
+- **Edit a connection** -> 選第二張網卡對應的連線，再選 **Edit**。若沒有連線設定，選 **Add** → **Ethernet**，在 **Device** 填實際網卡名稱，例如 `ens224`。
+- **IPv4 CONFIGURATION** -> 選 **Manual** → **Show**，在 **Addresses** 選 **Add** 並填入本機 IP/CIDR。練習 1 的 Server1、Server2 用 `192.168.23.11/24`、`192.168.23.12/24`；練習 2 用 `10.6.23.11/24`、`10.6.23.12/24`。`23` 換成考生代號。
+- **Gateway**、**DNS servers** -> 第二張網卡用於內網互通，這兩欄留空。練習 2 依題目配置 VMware 網卡，第一張網卡用 DHCP。
+- **Automatically connect** -> 用空白鍵勾選，選 **OK** 儲存，再用 **Back** 回主選單。
+- **Activate a connection** -> 選剛設定的連線。若名稱前已有 `*`，先選 **Deactivate**，再選 **Activate**；未啟用則直接選 **Activate**。看到 `*` 後回主選單選 **Quit**。
+- `ens224` -> 驗證時換成實際網卡；`10.6.23.12` -> 換成對方的 IP。確認本機 IP/CIDR 正確，兩台都設好後再確認 ping 有回應。
 
 驗證是否成功：
 
 ```bash
 ip -br addr show ens224
-nmcli -g connection.autoconnect connection show 'Wired connection 2'
-ping -c 4 10.6.23.12
-```
-
-### ==================== [網路] A1 設定固定 IP（第二張網卡沒有連線設定） ====================
-
-用途：當第二張網卡顯示 CONNECTION 為 -- 時，建立開機自動連線。
-
-指令：
-
-```bash
-nmcli connection add type ethernet ifname ens224 con-name ens224 ipv4.addresses 10.6.23.11/24 ipv4.method manual ipv4.never-default yes connection.autoconnect yes && nmcli connection up ens224
-```
-
-替換提醒：
-
-- ens224 -> 第二張網卡；IP 與對方 IP 依 A1 的對照替換。
-
-驗證是否成功：
-
-```bash
-ip -br addr show ens224
-nmcli -g connection.autoconnect connection show ens224
+ip route show default
 ping -c 4 10.6.23.12
 ```
 
