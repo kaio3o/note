@@ -30,12 +30,19 @@ cssclasses:
 > [!tip] 快速操作
 > 使用 `QuickAdd: 快速新增待辦` 會自動寫入 `每日筆記/YYYY-MM-DD.md`；點擊右側欄 **日曆** 日期即可開啟當日筆記。
 
-```dataview
-TASK
-FROM -"多益高頻單字"
-WHERE !completed
-SORT file.mtime DESC
-LIMIT 15
+### 📌 今日與逾期待辦
+```tasks
+not done
+(due on or before today) OR (scheduled on or before today)
+sort by due
+```
+
+### 🗓️ 之後的待辦
+```tasks
+not done
+(due after today) OR (no due date)
+sort by due
+limit 15
 ```
 
 ---
