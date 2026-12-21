@@ -1,6 +1,6 @@
 {
-  "locale": "zh-TW",
   "useMarkdownLinks": true,
   "newLinkFormat": "relative",
-  "showLineNumber": true
+  "showLineNumber": true,
+  "locale": "zh-TW"
 }
