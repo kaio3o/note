@@ -560,14 +560,3 @@ host -t cname web2.domainX.linux.class
 排錯：`systemctl status named-chroot`、`journalctl -u named-chroot -b`、`named-checkconf`、`named-checkzone domainX.linux.class /var/named/db.domainX.linux.class`（檢查語法超好用）。
 
 ---
-
-## 五、考前檢查表
-
-- [ ] 能不看筆記設定 IP（`nmcli`）、時區、chrony 來源
-- [ ] 能建立帳號／群組並設定 `chpasswd`
-- [ ] 能用 ACL 或群組設計多人目錄權限，並用 `su -` 切換帳號驗證
-- [ ] 能掛載磁碟並寫入 `/etc/fstab`，`mount -a` 無錯誤
-- [ ] 能用 `find` + 正規表示式找 UUID 檔案
-- [ ] 能找出可疑行程與觸發它的 cron
-- [ ] 能安裝 httpd / php / mariadb 並 `enable --now`，開防火牆
-- [ ] 每題做完都**重開機驗證**
