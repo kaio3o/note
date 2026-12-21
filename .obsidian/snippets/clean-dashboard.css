@@ -15,14 +15,20 @@
   border-radius: 12px;
 }
 
-/* 縮小側邊欄或筆記內的 Tasks 反鏈與冗餘資訊間距 */
-.mod-right-split .plugin-tasks-list-item {
-  font-size: 0.88em;
-  line-height: 1.45;
-  padding: 4px 0;
+/* 隱藏 Tasks 搜尋工具列與冗餘計數 */
+.plugin-tasks-toolbar,
+.tasks-count {
+  display: none !important;
 }
 
-.mod-right-split .tasks-backlink {
-  opacity: 0.55;
-  font-size: 0.82em;
+/* 縮小 Tasks 列表與反鏈間距，保持極簡 */
+.plugin-tasks-list-item {
+  font-size: 0.92em;
+  line-height: 1.5;
+  padding: 3px 0;
+}
+
+.tasks-backlink {
+  opacity: 0.5;
+  font-size: 0.8em;
 }

@@ -34,6 +34,11 @@ cssclasses:
 ```tasks
 not done
 (due on or before today) OR (scheduled on or before today)
+hide toolbar
+hide task count
+hide edit button
+hide postpone button
+hide backlink
 sort by due
 ```
 
@@ -41,6 +46,11 @@ sort by due
 ```tasks
 not done
 (due after today) OR (no due date)
+hide toolbar
+hide task count
+hide edit button
+hide postpone button
+hide backlink
 sort by due
 limit 15
 ```
