@@ -8,7 +8,8 @@
   "obsidian-icon-folder",
   "obsidian-quiet-outline",
   "dataview",
-  "calendar",
   "quickadd",
-  "editing-toolbar"
+  "editing-toolbar",
+  "obsidian-tasks-plugin",
+  "calendar"
 ]
