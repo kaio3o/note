@@ -6,7 +6,7 @@
       "type": "Capture",
       "command": true,
       "appendLink": false,
-      "captureTo": "{{DATE:YYYY-MM-DD}}.md",
+      "captureTo": "Daily/{{DATE:YYYY-MM-DD}}.md",
       "captureToActiveFile": false,
       "createFileIfItDoesNotExist": {
         "enabled": true,
