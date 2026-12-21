@@ -12,5 +12,11 @@
   "editing-toolbar",
   "obsidian-tasks-plugin",
   "calendar",
-  "google-calendar"
+  "google-calendar",
+  "obsidian-checklist-plugin",
+  "obsidian-day-planner",
+  "obsidian-kanban",
+  "obsidian-hider",
+  "omnisearch",
+  "cmdr"
 ]

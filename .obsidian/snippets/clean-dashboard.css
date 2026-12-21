@@ -1,0 +1,28 @@
+/* Dashboard & 側邊欄 Tasks 美化（搭配 Cupertino 主題） */
+.dashboard .markdown-preview-sizer,
+.dashboard .cm-sizer {
+  max-width: 1080px !important;
+}
+
+.dashboard table {
+  border-radius: 10px;
+  overflow: hidden;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.dashboard .callout {
+  border-radius: 12px;
+}
+
+/* 縮小側邊欄或筆記內的 Tasks 反鏈與冗餘資訊間距 */
+.mod-right-split .plugin-tasks-list-item {
+  font-size: 0.88em;
+  line-height: 1.45;
+  padding: 4px 0;
+}
+
+.mod-right-split .tasks-backlink {
+  opacity: 0.55;
+  font-size: 0.82em;
+}

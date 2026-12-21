@@ -2,7 +2,8 @@
   "theme": "obsidian",
   "nativeMenus": false,
   "enabledCssSnippets": [
-    "my_style"
+    "my_style",
+    "clean-dashboard"
   ],
   "cssTheme": "Cupertino",
   "accentColor": "#fa962a",
