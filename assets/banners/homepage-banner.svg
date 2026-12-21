@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1b26"/>
+      <stop offset="55%" stop-color="#24283b"/>
+      <stop offset="100%" stop-color="#1f2335"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#414868" stroke-width="0.6" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#grid)"/>
+  <circle cx="1020" cy="70" r="140" fill="#7aa2f7" opacity="0.08"/>
+  <circle cx="180" cy="240" r="110" fill="#bb9af7" opacity="0.07"/>
+  <rect x="64" y="102" width="6" height="76" rx="3" fill="url(#accent)"/>
+  <text x="90" y="132" font-family="Fira Code, Consolas, monospace" font-size="16" fill="#7aa2f7" letter-spacing="3">KAIO3O // PERSONAL KNOWLEDGE BASE</text>
+  <text x="90" y="174" font-family="Segoe UI, PingFang TC, Microsoft JhengHei, sans-serif" font-size="36" font-weight="700" fill="#c0caf5">Full-Stack · AI/NLP · IoT · AR Workspace</text>
+</svg>
