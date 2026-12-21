@@ -2,5 +2,13 @@
   "obsidian-git",
   "obsidian-custom-attachment-location",
   "obsidian-enhancing-export",
-  "site-publish-control"
+  "site-publish-control",
+  "obsidian-style-settings",
+  "obsidian-banners",
+  "obsidian-icon-folder",
+  "obsidian-quiet-outline",
+  "dataview",
+  "calendar",
+  "quickadd",
+  "editing-toolbar"
 ]

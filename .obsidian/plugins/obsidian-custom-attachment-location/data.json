@@ -5,7 +5,9 @@
   "customTokensStr": "",
   "duplicateNameSeparator": " ",
   "emptyAttachmentFolderBehavior": "DeleteWithEmptyParents",
-  "excludePaths": [],
+  "excludePaths": [
+    "assets/banners"
+  ],
   "excludePathsFromAttachmentCollecting": [],
   "generatedAttachmentFileName": "file-${date:YYYYMMDDHHmmssSSS}",
   "includePaths": [],

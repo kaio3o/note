@@ -2,3 +2,13 @@
 .obsidian/workspace-mobile.json
 __pycache__/
 *.pyc
+
+# 資訊安全：預設排除所有外掛設定檔與憑證，避免 API Key / OAuth Token 被 obsidian-git 意外提交
+.obsidian/plugins/*/data.json
+**/*token*.json
+**/*secret*.json
+**/*credential*.json
+.env
+.env.*
+*.pem
+*.key
