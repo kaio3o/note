@@ -6,12 +6,12 @@
       "type": "Capture",
       "command": true,
       "appendLink": false,
-      "captureTo": "Daily/{{DATE:YYYY-MM-DD}}.md",
+      "captureTo": "每日筆記/{{DATE:YYYY-MM-DD}}.md",
       "captureToActiveFile": false,
       "createFileIfItDoesNotExist": {
         "enabled": true,
         "createWithTemplate": true,
-        "template": "Templates/Daily Template.md"
+        "template": "範本/每日筆記範本.md"
       },
       "format": {
         "enabled": true,
@@ -46,12 +46,12 @@
       "type": "Capture",
       "command": true,
       "appendLink": false,
-      "captureTo": "Daily/{{DATE:YYYY-MM-DD}}.md",
+      "captureTo": "每日筆記/{{DATE:YYYY-MM-DD}}.md",
       "captureToActiveFile": false,
       "createFileIfItDoesNotExist": {
         "enabled": true,
         "createWithTemplate": true,
-        "template": "Templates/Daily Template.md"
+        "template": "範本/每日筆記範本.md"
       },
       "format": {
         "enabled": true,
@@ -83,7 +83,7 @@
   ],
   "inputPrompt": "single-line",
   "devMode": false,
-  "templateFolderPath": "Templates",
+  "templateFolderPath": "範本",
   "announceUpdates": false,
   "version": "2.35.2",
   "enableRibbonIcon": false,

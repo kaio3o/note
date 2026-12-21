@@ -28,7 +28,7 @@ cssclasses:
 ## ✅ 待辦事項（Tasks）
 
 > [!tip] 快速操作
-> 使用 `QuickAdd: 快速新增待辦` 會自動寫入 `Daily/YYYY-MM-DD.md`；點擊右側欄 **Calendar** 日期即可開啟當日 Daily Note。
+> 使用 `QuickAdd: 快速新增待辦` 會自動寫入 `每日筆記/YYYY-MM-DD.md`；點擊右側欄 **日曆** 日期即可開啟當日筆記。
 
 ```dataview
 TASK
