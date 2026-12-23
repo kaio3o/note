@@ -1,4 +1,17 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"3e267337b9fa0510","x":15,"y":-87,"width":250,"height":60,"type":"text","text":"改造成工作臺"},
+		{"id":"16ff551986a79a30","x":340,"y":-87,"width":250,"height":60,"type":"text","text":"另外視窗"},
+		{"id":"ff178fa6e4157068","x":-340,"y":-87,"width":250,"height":60,"type":"text","text":"Deskhub 更新"},
+		{"id":"8a013236853b2006","x":680,"y":-84,"width":250,"height":60,"type":"text","text":"時間線"},
+		{"id":"1562200e2faf63f4","x":680,"y":-200,"width":250,"height":60,"type":"text","text":"白板區域(子任務)"},
+		{"id":"dffc45513045ca3e","type":"text","text":"隨手記便條區","x":680,"y":40,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"eec32f31ce60aa3e","fromNode":"ff178fa6e4157068","fromSide":"right","toNode":"3e267337b9fa0510","toSide":"left"},
+		{"id":"a5e7bc05d9e40a48","fromNode":"3e267337b9fa0510","fromSide":"right","toNode":"16ff551986a79a30","toSide":"left"},
+		{"id":"43c8d35c83718faa","fromNode":"16ff551986a79a30","fromSide":"right","toNode":"1562200e2faf63f4","toSide":"left"},
+		{"id":"5db4ee86977e90af","fromNode":"16ff551986a79a30","fromSide":"right","toNode":"8a013236853b2006","toSide":"left"},
+		{"id":"44e81d6de85c5265","fromNode":"16ff551986a79a30","fromSide":"right","toNode":"dffc45513045ca3e","toSide":"left"}
+	]
 }
