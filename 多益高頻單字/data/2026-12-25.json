@@ -1,0 +1,7775 @@
+{
+  "version": "1.0",
+  "date": "2026-12-25",
+  "level": "TOEIC 395 baseline",
+  "totalCount": 40,
+  "reviewCount": 160,
+  "reviewIntervals": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "words": [
+    {
+      "id": "20261225_001",
+      "word": "kick",
+      "phonetic": "/kɪk/",
+      "pos": "verb",
+      "meaning": [
+        "踢",
+        "啟動",
+        "開始(比喻)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The marketing department will kick off the nationwide holiday promotional campaign this Friday.",
+        "zh": "行銷部門將於本週五正式拉開全國性節日促銷活動的序幕啟動 (kick off)。"
+      },
+      "mnemonic": "kick off (揭幕/正式開跑) 是商務專案大會最經典片語 (kickoff meeting)。",
+      "collocations": [
+        "kick off a campaign",
+        "kickoff meeting"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_002",
+      "word": "closely",
+      "phonetic": "/ˈkloʊsli/",
+      "pos": "adverb",
+      "meaning": [
+        "緊密地",
+        "密切地",
+        "仔細地"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The quality assurance team works closely with factory engineers to eradicate manufacturing defects.",
+        "zh": "品管團隊與工廠工程師緊密密切合作 (work closely with)，以徹底消除生產製造瑕疵。"
+      },
+      "mnemonic": "close (緊密的) + -ly -> 密切協同、仔細關注 (work closely with, monitor closely)。",
+      "collocations": [
+        "work closely with",
+        "monitor closely"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_003",
+      "word": "multiple",
+      "phonetic": "/ˈmʌltɪpl/",
+      "pos": "adjective",
+      "meaning": [
+        "多個的",
+        "多重的",
+        "倍數(名詞)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The database architect designed a system capable of handling multiple concurrent user queries flawlessly.",
+        "zh": "資料庫架構師設計了一套能夠完美處理多個並行使用者查詢的系統。"
+      },
+      "mnemonic": "multi- (許多) + -ple (摺疊/倍) -> 多倍的、多個的 (multiple options)。",
+      "collocations": [
+        "multiple options",
+        "multiple locations"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "multi- 多",
+        "plic/ple- 摺/倍"
+      ]
+    },
+    {
+      "id": "20261225_004",
+      "word": "yield",
+      "phonetic": "/jiːld/",
+      "pos": "verb",
+      "meaning": [
+        "產出",
+        "產生利息/收益",
+        "讓步",
+        "收益率(名詞)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The government treasury bond investment yields a steady five percent annual return.",
+        "zh": "這筆政府國庫債券投資每年穩定產生百分之五的收益報酬率 (yields return)。"
+      },
+      "mnemonic": "金融必考名詞/動詞：bond yield (債券收益率)、yield dividends (產生配息)。",
+      "collocations": [
+        "high yield",
+        "yield results"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_005",
+      "word": "via",
+      "phonetic": "/ˈvaɪə/",
+      "pos": "preposition",
+      "meaning": [
+        "經由",
+        "透過",
+        "取道"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Customers may submit formal warranty claim documentation via our encrypted online portal.",
+        "zh": "客戶可透過我們加密的線上入口網站 (via our portal) 提交正式保固理賠文件。"
+      },
+      "mnemonic": "拉丁語 via (道路) -> 透過...途徑或取道經由。",
+      "collocations": [
+        "via email",
+        "travel via"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "vi- 道路"
+      ]
+    },
+    {
+      "id": "20261225_006",
+      "word": "legislation",
+      "phonetic": "/ˌledʒɪsˈleɪʃn/",
+      "pos": "noun",
+      "meaning": [
+        "法律",
+        "法規",
+        "立法"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Newly enacted labor legislation mandates higher overtime compensation rates for shift workers.",
+        "zh": "新頒布施行的勞動法規 (labor legislation) 強制規定輪班人員享有更高的加班費補償費率。"
+      },
+      "mnemonic": "leg- (法律) + lat (帶來/提出) + -ion -> 制定通過的法律規範。",
+      "collocations": [
+        "pass legislation",
+        "environmental legislation"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "leg- 法律",
+        "lat- 攜帶/承擔",
+        "-ion 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261225_007",
+      "word": "county",
+      "phonetic": "/ˈkaʊnti/",
+      "pos": "noun",
+      "meaning": [
+        "縣",
+        "郡"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The county chamber of commerce presented an award recognizing our local job creation contributions.",
+        "zh": "郡縣商會 (county chamber of commerce) 頒發獎項，表彰我們對當地促進就業所做的貢獻。"
+      },
+      "mnemonic": "county commissioner (郡縣行政長官) 或 county clerk (地方行政官員)。",
+      "collocations": [
+        "county government",
+        "across the county"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_008",
+      "word": "unlike",
+      "phonetic": "/ʌnˈlaɪk/",
+      "pos": "preposition",
+      "meaning": [
+        "與...不同",
+        "不像"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Unlike traditional mechanical cash registers, this cloud-based point-of-sale system updates inventory automatically.",
+        "zh": "與傳統機械收銀機截然不同的是 (unlike traditional...)，這套雲端 POS 銷售系統會自動同步更新庫存。"
+      },
+      "mnemonic": "un- (不) + like (像) -> 與...截然不同對照。",
+      "collocations": [
+        "unlike traditional",
+        "unlike before"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_009",
+      "word": "mobile",
+      "phonetic": "/ˈmoʊbl/",
+      "pos": "adjective",
+      "meaning": [
+        "行動的",
+        "流動的",
+        "手持裝置的"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Software designers optimized the customer onboarding interface specifically for mobile devices.",
+        "zh": "軟體設計師特別針對行動手持裝置 (mobile devices) 最佳化了新客戶開通引導介面。"
+      },
+      "mnemonic": "mob- (移動) + -ile -> 便於隨身攜帶移動的 (mobile phone, mobile device)。",
+      "collocations": [
+        "mobile device",
+        "mobile application"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "mob/mot- 移動",
+        "-ile 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261225_010",
+      "word": "assistant",
+      "phonetic": "/əˈsɪstənt/",
+      "pos": "noun",
+      "meaning": [
+        "助理",
+        "助手",
+        "副手"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The executive administrative assistant coordinates international travel itineraries for company vice presidents.",
+        "zh": "行政特助 (administrative assistant) 負責為公司副總裁統籌協調國際差旅行程。"
+      },
+      "mnemonic": "assist (協助) + -ant (人) -> 提供專業行政支援的人 -> 助理。",
+      "collocations": [
+        "administrative assistant",
+        "executive assistant"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ad- 朝向",
+        "sist- 站立",
+        "-ant 人"
+      ]
+    },
+    {
+      "id": "20261225_011",
+      "word": "implement",
+      "phonetic": "/ˈɪmplɪment/",
+      "pos": "verb",
+      "meaning": [
+        "實施",
+        "貫徹執行",
+        "器具(名詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The manufacturing enterprise plans to implement rigorous new quality control protocols next month.",
+        "zh": "該製造企業計劃於下個月正式實施嚴格的新品質控管規範 (implement protocols)。"
+      },
+      "mnemonic": "im- (在內) + ple (填滿/充實) + -ment -> 使計畫充實落地實行 -> 實施貫徹。",
+      "collocations": [
+        "implement changes",
+        "implement a plan"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "im- 內",
+        "ple/plet- 填滿",
+        "-ment 動詞/名詞後綴"
+      ]
+    },
+    {
+      "id": "20261225_012",
+      "word": "chart",
+      "phonetic": "/tʃɑːrt/",
+      "pos": "noun",
+      "meaning": [
+        "圖表",
+        "排行榜",
+        "繪製圖表(動詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The presentation slide includes an organizational chart illustrating reporting hierarchies clearly.",
+        "zh": "簡報投影片中包含一張組織架構圖表 (organizational chart)，清晰呈現呈報彙報層級階層。"
+      },
+      "mnemonic": "organizational chart (組織架構圖) 或 pie chart / bar chart (圓餅圖/長條圖)。",
+      "collocations": [
+        "organizational chart",
+        "pie chart"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_013",
+      "word": "attach",
+      "phonetic": "/əˈtætʃ/",
+      "pos": "verb",
+      "meaning": [
+        "附加",
+        "貼上",
+        "檢附"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Please attach your itemized expense receipts to the completed reimbursement claim form.",
+        "zh": "請將您的各項消費逐筆明細收據隨附於填妥之費用報銷申請表上 (attach receipts)。"
+      },
+      "mnemonic": "at- (朝向) + tach (釘子/扣上) -> 釘在一起檢附隨函附上 (attached file)。",
+      "collocations": [
+        "attach a file",
+        "attach receipts"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ad- 朝向",
+        "stak/tach- 釘子/固定"
+      ]
+    },
+    {
+      "id": "20261225_014",
+      "word": "hell",
+      "phonetic": "/hel/",
+      "pos": "noun",
+      "meaning": [
+        "極度困境",
+        "苦難折磨",
+        "地獄"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Navigating the airport during the severe holiday blizzard was complete hell for business commuters.",
+        "zh": "在猛烈假期暴風雪中奔波於機場，對商務差旅通勤者而言簡直是一場極度折磨人的苦難 (complete hell)。"
+      },
+      "mnemonic": "口語在形容極度混亂痛苦難耐的差旅或加班情境時使用。",
+      "collocations": [
+        "what the hell",
+        "pure hell"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_015",
+      "word": "everywhere",
+      "phonetic": "/ˈevriwer/",
+      "pos": "adverb",
+      "meaning": [
+        "處處",
+        "到處",
+        "四處"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The corporate omnichannel marketing campaign ensured that the new brand logo was visible everywhere.",
+        "zh": "這場企業全通路整合行銷宣傳確保了新品牌標誌處處可見 (visible everywhere)。"
+      },
+      "mnemonic": "every (每個) + where (地方) -> 到處、四處可見。",
+      "collocations": [
+        "visible everywhere",
+        "almost everywhere"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_016",
+      "word": "advise",
+      "phonetic": "/ədˈvaɪz/",
+      "pos": "verb",
+      "meaning": [
+        "建議",
+        "忠告",
+        "通知"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "We strongly advise passengers to verify their terminal departure gates on airport display screens.",
+        "zh": "我們強烈建議旅客透過機場螢幕再次核對確認其航廈登機門 (strongly advise to)。"
+      },
+      "mnemonic": "ad- (朝向) + vis (看) -> 給出看法指點 -> 建議；注意動詞是 advise，名詞是 advice。",
+      "collocations": [
+        "strongly advise",
+        "advise against"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ad- 朝向",
+        "vis- 看"
+      ]
+    },
+    {
+      "id": "20261225_017",
+      "word": "household",
+      "phonetic": "/ˈhaʊshoʊld/",
+      "pos": "noun",
+      "meaning": [
+        "家庭",
+        "家戶",
+        "家喻戶曉的(形容詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "After years of pervasive media advertising, the innovative smart appliance brand became a household name.",
+        "zh": "歷經多年的鋪天蓋地媒體廣告宣傳，該智慧家電品牌成為家喻戶曉的知名品牌 (household name)。"
+      },
+      "mnemonic": "household name (家喻戶曉的名字/名牌) 是商業行銷經典片語。",
+      "collocations": [
+        "household name",
+        "household income"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_018",
+      "word": "acknowledge",
+      "phonetic": "/əkˈnɑːlɪdʒ/",
+      "pos": "verb",
+      "meaning": [
+        "確認收到",
+        "承認",
+        "感謝表彰"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Please acknowledge receipt of the attached contract by replying directly to this email message.",
+        "zh": "請直接回覆此電子郵件，以確認收到所附合約 (acknowledge receipt)。"
+      },
+      "mnemonic": "acknowledge receipt of (確認收到...已收悉) 為多益商務信件最高頻句型之一！",
+      "collocations": [
+        "acknowledge receipt",
+        "acknowledge contributions"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ac- 朝向",
+        "know- 知道",
+        "ledge- 狀態"
+      ]
+    },
+    {
+      "id": "20261225_019",
+      "word": "reward",
+      "phonetic": "/rɪˈwɔːrd/",
+      "pos": "noun",
+      "meaning": [
+        "獎勵",
+        "回報",
+        "酬勞",
+        "酬謝(動詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Credit card members accumulate points that can be redeemed for airline miles and travel rewards.",
+        "zh": "信用卡卡友可累積紅利點數，用以兌換航空哩程與各項旅遊獎勵回饋 (travel rewards)。"
+      },
+      "mnemonic": "customer reward program (顧客獎勵回饋方案) 或 performance reward (績效獎勵)。",
+      "collocations": [
+        "reward program",
+        "financial reward"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "re- 再次",
+        "ward/guard- 留意/守護"
+      ]
+    },
+    {
+      "id": "20261225_020",
+      "word": "east",
+      "phonetic": "/iːst/",
+      "pos": "noun",
+      "meaning": [
+        "東方",
+        "東部",
+        "東部的(形容詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A1"
+      ],
+      "example": {
+        "en": "The corporate freight distribution center is situated ten miles east of the central cargo airport.",
+        "zh": "這座企業貨運集散中心坐落於中央貨運機場以東十英里處。"
+      },
+      "mnemonic": "east wing (東翼展廳) 或 east coast (東海岸航線)。",
+      "collocations": [
+        "east coast",
+        "east wing"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_021",
+      "word": "hat",
+      "phonetic": "/hæt/",
+      "pos": "noun",
+      "meaning": [
+        "帽子",
+        "頭銜/職位角色(比喻)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A1"
+      ],
+      "example": {
+        "en": "Factory visitors must put on a hard safety hat before entering the active manufacturing floor.",
+        "zh": "工廠參訪訪客在進入正在作業的生產車間前，必須戴上硬質安全帽 (hard hat)。"
+      },
+      "mnemonic": "hard hat (工地安全防護帽) 或 wear many hats (身兼多職)。",
+      "collocations": [
+        "hard hat",
+        "wear many hats"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_022",
+      "word": "academic",
+      "phonetic": "/ˌækəˈdemɪk/",
+      "pos": "adjective",
+      "meaning": [
+        "學術的",
+        "大學的",
+        "學者(名詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The corporation collaborates closely with leading academic institutions on advanced battery research projects.",
+        "zh": "該企業在尖端電池研發專案上與頂尖學術機構 (academic institutions) 展開緊密合作。"
+      },
+      "mnemonic": "academy (學院) + -ic -> 學術界的、研究機構的。",
+      "collocations": [
+        "academic institution",
+        "academic journal"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "acad- 柏拉圖學園",
+        "-ic 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261225_023",
+      "word": "voter",
+      "phonetic": "/ˈvoʊtər/",
+      "pos": "noun",
+      "meaning": [
+        "投票人",
+        "選民"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Eligible proxy voters approved the executive stock compensation package during the annual general meeting.",
+        "zh": "具資格之委託投票股東在年度股東大會中表決通過了高階主管股票薪酬方案。"
+      },
+      "mnemonic": "vote (投票) + -er (人) -> 行使投票權的選民或股東表決人 (proxy voter)。",
+      "collocations": [
+        "registered voter",
+        "proxy voter"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "vot- 發誓/投票",
+        "-er 人"
+      ]
+    },
+    {
+      "id": "20261225_024",
+      "word": "meanwhile",
+      "phonetic": "/ˈmiːnwaɪl/",
+      "pos": "adverb",
+      "meaning": [
+        "同時",
+        "在此期間"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Engineers are finalizing product schematics; meanwhile, the marketing division is drafting press announcements.",
+        "zh": "工程師正定稿產品架構圖；在此同時 (meanwhile)，行銷部門正在草擬新聞發布通告。"
+      },
+      "mnemonic": "mean (中間) + while (時間) -> 在這兩個事件中間的同一時間 -> 同時。",
+      "collocations": [
+        "meanwhile in the background",
+        "meanwhile the company"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_025",
+      "word": "furthermore",
+      "phonetic": "/ˌfɜːrðərˈmɔːr/",
+      "pos": "adverb",
+      "meaning": [
+        "此外",
+        "再者",
+        "而且"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The proposed venue offers modern audio-visual technology; furthermore, rental rates fit well within budget.",
+        "zh": "提議的活動場地配備現代化視聽技術；此外 (furthermore)，場地租金也完全符合預算考量。"
+      },
+      "mnemonic": "further (進一步) + more (更多) -> 遞進連詞：此外、再者。",
+      "collocations": [
+        "furthermore it provides",
+        "furthermore we must"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_026",
+      "word": "accuse",
+      "phonetic": "/əˈkjuːz/",
+      "pos": "verb",
+      "meaning": [
+        "指控",
+        "控告",
+        "指責"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "A rival software startup moved to accuse the enterprise of infringing proprietary mobile patents.",
+        "zh": "一家競爭對手軟體新創公司採取行動，指控該企業侵犯了其專屬行動專利權 (accuse of infringing)。"
+      },
+      "mnemonic": "ac- (朝向) + cuse/cause (訴訟事由) -> 對人提出訴訟指控 (accuse of)。",
+      "collocations": [
+        "accuse of",
+        "falsely accuse"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ad- 朝向",
+        "caus- 原因/訴訟"
+      ]
+    },
+    {
+      "id": "20261225_027",
+      "word": "scientific",
+      "phonetic": "/ˌsaɪənˈtɪfɪk/",
+      "pos": "adjective",
+      "meaning": [
+        "科學的",
+        "嚴謹的"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The biotech laboratory publishes its experimental findings in peer-reviewed scientific journals.",
+        "zh": "該生技實驗室將其實驗研究成果發表於經同儕審查的專業科學期刊 (scientific journals) 上。"
+      },
+      "mnemonic": "science (科學) + -ific (引起/產生的) -> 科學嚴謹的 (scientific research/data)。",
+      "collocations": [
+        "scientific research",
+        "scientific evidence"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "sci- 知道/科學",
+        "fic- 做",
+        "-ic 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261225_028",
+      "word": "wage",
+      "phonetic": "/weɪdʒ/",
+      "pos": "noun",
+      "meaning": [
+        "工資",
+        "時薪",
+        "薪水",
+        "開展/進行(動詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Local municipal labor authorities enacted an increase in the statutory minimum hourly wage.",
+        "zh": "地方市政勞動當局頒布提高了法定最低時薪工資 (minimum wage)。"
+      },
+      "mnemonic": "hourly wage (時薪) 或 minimum wage (最低工資)；注意 salary 多指按月或年計薪。",
+      "collocations": [
+        "minimum wage",
+        "hourly wage"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_029",
+      "word": "absence",
+      "phonetic": "/ˈæbsəns/",
+      "pos": "noun",
+      "meaning": [
+        "缺席",
+        "缺勤",
+        "缺乏"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Employees requesting an extended leave of absence must obtain prior written approval from management.",
+        "zh": "員工申請延長留職停薪請假 (leave of absence) 必須事先取得管理層的書面核准。"
+      },
+      "mnemonic": "ab- (離去) + sence/esse (在場存在) -> 不在場 -> 缺勤請假 (leave of absence)。",
+      "collocations": [
+        "leave of absence",
+        "in the absence of"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ab- 離開",
+        "esse/ent- 存在",
+        "-ence 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261225_030",
+      "word": "construct",
+      "phonetic": "/kənˈstrʌkt/",
+      "pos": "verb",
+      "meaning": [
+        "建造",
+        "構建",
+        "組建"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The logistics conglomerate plans to construct a state-of-the-art automated fulfillment hub near the airport.",
+        "zh": "該物流集團計劃在機場附近建造一座最先進的自動化履約物流樞紐。"
+      },
+      "mnemonic": "con- (共同) + struct (堆疊/建造) -> 建造施工 (construct a building)。",
+      "collocations": [
+        "construct a facility",
+        "construct a building"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "con- 共同",
+        "struct- 建造"
+      ]
+    },
+    {
+      "id": "20261225_031",
+      "word": "remark",
+      "phonetic": "/rɪˈmɑːrk/",
+      "pos": "noun",
+      "meaning": [
+        "致詞",
+        "評論",
+        "談話",
+        "談論(動詞)"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The chief executive officer delivered opening remarks welcoming delegates to the annual symposium.",
+        "zh": "執行長發表了熱情洋溢的開幕致詞 (opening remarks)，竭誠歡迎各位與會代表蒞臨年度研討會。"
+      },
+      "mnemonic": "opening remarks (開幕致詞) / closing remarks (閉幕致詞) 為大會會議核心片語！",
+      "collocations": [
+        "opening remarks",
+        "closing remarks"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "re- 再次",
+        "mark- 記號/標記"
+      ]
+    },
+    {
+      "id": "20261225_032",
+      "word": "medicine",
+      "phonetic": "/ˈmedɪsn/",
+      "pos": "noun",
+      "meaning": [
+        "藥物",
+        "醫學",
+        "藥劑"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The company's comprehensive medical benefit plan covers both generic and branded prescription medicine.",
+        "zh": "公司的全面醫療福利計畫涵蓋了原廠藥與學名處方藥物 (prescription medicine) 的全額給付。"
+      },
+      "mnemonic": "prescription medicine (處方藥) 是醫療保險與藥局情境常考搭配。",
+      "collocations": [
+        "prescription medicine",
+        "practicing medicine"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "med- 治療/量度",
+        "-ine 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261225_033",
+      "word": "professor",
+      "phonetic": "/prəˈfesər/",
+      "pos": "noun",
+      "meaning": [
+        "教授"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "A distinguished economics professor was invited as the keynote speaker for our investment summit.",
+        "zh": "一位享譽學界的知名經濟學教授受邀擔任我們投資高峰會的主講嘉賓。"
+      },
+      "mnemonic": "pro- (向前) + fess (說/宣稱) + -or (人) -> 在眾人面前傳道授業的人 -> 大學教授。",
+      "collocations": [
+        "university professor",
+        "adjunct professor"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "pro- 向前",
+        "fess- 說話",
+        "-or 人"
+      ]
+    },
+    {
+      "id": "20261225_034",
+      "word": "rare",
+      "phonetic": "/rer/",
+      "pos": "adjective",
+      "meaning": [
+        "稀有的",
+        "罕見的",
+        "三分熟的"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Securing unencumbered prime commercial downtown property at this price represents a rare opportunity.",
+        "zh": "以如此優惠價格取得市中心無產權負擔的精華商業地產，實屬極為罕見的難得良機 (rare opportunity)。"
+      },
+      "mnemonic": "rare opportunity (千載難逢的良機)；牛排三分熟為 rare。",
+      "collocations": [
+        "rare opportunity",
+        "rare occasion"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_035",
+      "word": "intention",
+      "phonetic": "/ɪnˈtenʃn/",
+      "pos": "noun",
+      "meaning": [
+        "意圖",
+        "打算",
+        "意向書"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Both corporate parties signed a non-binding letter of intention to formalize prospective merger discussions.",
+        "zh": "雙方企業簽署了一份不具約束力的合作意向書 (letter of intent / intention)，以推動後續潛在合併洽談。"
+      },
+      "mnemonic": "letter of intention / letter of intent (LOI 意向書) 是商務併購必備詞彙。",
+      "collocations": [
+        "letter of intention",
+        "have every intention"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_036",
+      "word": "dozen",
+      "phonetic": "/ˈdʌzn/",
+      "pos": "noun",
+      "meaning": [
+        "一打",
+        "十二個",
+        "幾十個(複數比喻)"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The corporate catering department ordered six dozen gourmet cupcakes for the product reveal party.",
+        "zh": "企業外燴部門為新產品揭幕派對預訂了六打 (six dozen) 精緻美味的杯子蛋糕。"
+      },
+      "mnemonic": "a dozen (一打12個)；dozens of (數十個、許多)。",
+      "collocations": [
+        "a dozen",
+        "dozens of candidates"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_037",
+      "word": "settlement",
+      "phonetic": "/ˈsetlmənt/",
+      "pos": "noun",
+      "meaning": [
+        "和解",
+        "清算交割",
+        "定居點"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The two competing tech firms reached an out-of-court financial settlement regarding the trademark dispute.",
+        "zh": "兩家互相競爭的科技公司就商標爭端達成了庭外財務和解協議 (out-of-court settlement)。"
+      },
+      "mnemonic": "settle (解決/結算) + -ment -> 達成協議平息爭端或款項結清交割 -> 和解、結算清算。",
+      "collocations": [
+        "out-of-court settlement",
+        "reach a settlement"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "settle- 定居/安置",
+        "-ment 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261225_038",
+      "word": "gap",
+      "phonetic": "/ɡæp/",
+      "pos": "noun",
+      "meaning": [
+        "差距",
+        "分歧",
+        "缺口"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The company established a comprehensive mentorship program to bridge the technical knowledge gap.",
+        "zh": "公司建立了全面的導師培育計畫，以彌合縮小專業技術知識差距 (bridge the gap)。"
+      },
+      "mnemonic": "bridge the gap (彌合差距缺口) 或 market gap (市場未被滿足的空白缺口)。",
+      "collocations": [
+        "bridge the gap",
+        "gap between"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_039",
+      "word": "widely",
+      "phonetic": "/ˈwaɪdli/",
+      "pos": "adverb",
+      "meaning": [
+        "廣泛地",
+        "普遍地"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Our cloud enterprise resource software is widely used by multinational corporations across Europe.",
+        "zh": "我們的雲端企業資源規劃軟體被全歐洲的眾多跨國企業所廣泛普遍採用 (widely used by)。"
+      },
+      "mnemonic": "wide (廣泛的) + -ly -> 廣受認可、普及地 (widely used, widely accepted)。",
+      "collocations": [
+        "widely used",
+        "widely recognized"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261225_040",
+      "word": "minimum",
+      "phonetic": "/ˈmɪnɪməm/",
+      "pos": "noun",
+      "meaning": [
+        "最低限度",
+        "最小值",
+        "最低的(形容詞)"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The posted position requires a minimum of three years of commercial software engineering experience.",
+        "zh": "該公開職缺要求具備至少三年 (a minimum of three years) 商用軟體工程相關實務經驗。"
+      },
+      "mnemonic": "mini- (微小) + -mum (最高級/極值) -> 最低極限 (a minimum of, minimum wage)。",
+      "collocations": [
+        "a minimum of",
+        "minimum requirement"
+      ],
+      "reviewDates": [
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-24"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "mini- 小",
+        "-mum 中性最高級名詞尾"
+      ]
+    }
+  ],
+  "reviewWords": [
+    {
+      "id": "20261125_001",
+      "word": "fear",
+      "phonetic": "/fɪr/",
+      "pos": "noun",
+      "meaning": [
+        "擔憂",
+        "害怕",
+        "恐懼(動詞)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Financial market analysts expressed fear that inflation could dampen consumer holiday spending.",
+        "zh": "金融市場分析師表達了擔憂，認為通貨膨脹可能會抑制消費者的節慶開銷。"
+      },
+      "mnemonic": "市場憂慮用語：for fear of (唯恐/以免)。",
+      "collocations": [
+        "express fear",
+        "for fear of"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_002",
+      "word": "aim",
+      "phonetic": "/eɪm/",
+      "pos": "noun",
+      "meaning": [
+        "目標",
+        "宗旨",
+        "旨在(動詞)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Our new digital marketing campaign aims to increase brand recognition among young entrepreneurs.",
+        "zh": "我們的新數位行銷推廣活動旨在提升年輕創業家對品牌的認知度。"
+      },
+      "mnemonic": "目標宗旨動詞句型：aim to do something (旨在做某事)。",
+      "collocations": [
+        "aim to",
+        "main aim"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_003",
+      "word": "television",
+      "phonetic": "/ˈtɛləvɪʒən/",
+      "pos": "noun",
+      "meaning": [
+        "電視",
+        "電視廣告"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The corporation allocated twenty percent of its promotional budget to national television advertisements.",
+        "zh": "該企業將其百分之二十的宣傳推廣預算提撥用於全國電視廣告。"
+      },
+      "mnemonic": "廣告媒體與飯店設施：television commercial (電視廣告)、flat-screen television (平面電視)。",
+      "collocations": [
+        "television commercial",
+        "on television"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_004",
+      "word": "serious",
+      "phonetic": "/ˈsɪriəs/",
+      "pos": "adjective",
+      "meaning": [
+        "嚴重的",
+        "嚴肅的",
+        "認真的"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Factory supervisors initiated a thorough safety audit following a serious machinery malfunction.",
+        "zh": "工廠主管在發生一起嚴重的機械故障後發起了一次徹底的安全審計。"
+      },
+      "mnemonic": "問題嚴重性形容詞：serious problem (嚴重問題)、take seriously (認真看待)。",
+      "collocations": [
+        "serious problem",
+        "take seriously"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_005",
+      "word": "target",
+      "phonetic": "/ˈtɑːrɡɪt/",
+      "pos": "noun",
+      "meaning": [
+        "目標",
+        "指標",
+        "瞄準鎖定(動詞)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The corporate sales division achieved its annual revenue target three weeks ahead of schedule.",
+        "zh": "企業銷售部門提前三週順利達成了其年度營收指標目標。"
+      },
+      "mnemonic": "多益商業核心搭配：meet a target (達成目標)、target market (目標市場)。",
+      "collocations": [
+        "target market",
+        "sales target"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_006",
+      "word": "degree",
+      "phonetic": "/dɪˈɡriː/",
+      "pos": "noun",
+      "meaning": [
+        "學位",
+        "程度",
+        "度數"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The senior consulting vacancy requires a master's degree in business administration or economics.",
+        "zh": "這項資深顧問職缺要求具備企管或經濟學碩士學位。"
+      },
+      "mnemonic": "履歷學歷與程度：bachelor's degree (學士學位)、to some degree (在某種程度上)。",
+      "collocations": [
+        "college degree",
+        "to some degree"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_007",
+      "word": "pull",
+      "phonetic": "/pʊl/",
+      "pos": "verb",
+      "meaning": [
+        "拉",
+        "撤回",
+        "下架(pull from shelves)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The retailer decided to pull defective batches of electrical cords from store shelves immediately.",
+        "zh": "該零售商決定立即將有瑕疵批次的電源線從門市貨架上下架。"
+      },
+      "mnemonic": "商品下架與合作：pull from the market (從市場下架回收)、pull together (齊心協力)。",
+      "collocations": [
+        "pull out",
+        "pull together"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_008",
+      "word": "red",
+      "phonetic": "/rɛd/",
+      "pos": "adjective",
+      "meaning": [
+        "虧損的(in the red)",
+        "紅色的"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Due to unexpected manufacturing equipment repairs, the regional branch operated in the red this quarter.",
+        "zh": "由於無預警的製造設備維修支出，該區域分公司本季度陷入了赤字虧損狀態。"
+      },
+      "mnemonic": "多益財會超級成語考點：in the red (赤字/虧損)，反義詞為 in the black (獲利盈餘)！",
+      "collocations": [
+        "in the red",
+        "red tape"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_009",
+      "word": "husband",
+      "phonetic": "/ˈhʌzbənd/",
+      "pos": "noun",
+      "meaning": [
+        "丈夫",
+        "配偶"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The employee travel package allows staff members to bring their husband or wife at a discounted rate.",
+        "zh": "這套員工差旅套裝方案允許員工以折扣價攜同其丈夫或妻子同行。"
+      },
+      "mnemonic": "家庭福利政策：husband and wife (夫妻配偶)。",
+      "collocations": [
+        "husband and wife",
+        "her husband"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_010",
+      "word": "access",
+      "phonetic": "/ˈæksɛs/",
+      "pos": "noun",
+      "meaning": [
+        "存取權",
+        "使用權",
+        "進入(動詞)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Authorized administrative personnel are granted full digital access to confidential client files.",
+        "zh": "獲得授權的行政人員獲准擁有查閱機密客戶檔案的完整數位存取權限。"
+      },
+      "mnemonic": "多益不可數名詞大考點：have access to (有權使用/進入)。",
+      "collocations": [
+        "have access to",
+        "internet access"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ac- 向 (ad-)",
+        "cess 走 → 走近"
+      ]
+    },
+    {
+      "id": "20261125_011",
+      "word": "movement",
+      "phonetic": "/ˈmuːvmənt/",
+      "pos": "noun",
+      "meaning": [
+        "變動",
+        "趨勢",
+        "移動"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "International market analysts tracked currency exchange movements over the preceding three quarters.",
+        "zh": "國際市場分析師追蹤記錄了前三個季度的貨幣匯率波動走勢。"
+      },
+      "mnemonic": "貨物流轉與價格走勢：cargo movement (貨物轉運)、price movement (價格變動)。",
+      "collocations": [
+        "cargo movement",
+        "price movement"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "mov 移動",
+        "-ment 名詞"
+      ]
+    },
+    {
+      "id": "20261125_012",
+      "word": "treat",
+      "phonetic": "/triːt/",
+      "pos": "verb",
+      "meaning": [
+        "對待",
+        "款待",
+        "處理"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Our corporate customer service philosophy dictates that we treat every client with utmost respect.",
+        "zh": "我們的企業客戶服務哲學要求我們必須以最大的尊重來對待每一位客戶。"
+      },
+      "mnemonic": "待客之道動詞：treat someone with respect (以尊重對待某人)。",
+      "collocations": [
+        "treat with respect",
+        "treat customers"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_013",
+      "word": "identify",
+      "phonetic": "/aɪˈdɛntəfaɪ/",
+      "pos": "verb",
+      "meaning": [
+        "識別",
+        "查明",
+        "指明"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Quality assurance technicians performed comprehensive tests to identify the cause of the system error.",
+        "zh": "品保技術人員實施了全面檢測以查明系統錯誤的起因。"
+      },
+      "mnemonic": "問題分析核心字：identify problems (找出問題)、identify opportunities (辨認商機)。",
+      "collocations": [
+        "identify a problem",
+        "identify areas"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ident 相同",
+        "-ify 使成為"
+      ]
+    },
+    {
+      "id": "20261125_014",
+      "word": "loss",
+      "phonetic": "/lɔːs/",
+      "pos": "noun",
+      "meaning": [
+        "虧損",
+        "損失",
+        "喪失"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The financial quarterly report showed a net operating loss due to unexpected legal expenditures.",
+        "zh": "財務季度報告顯示，由於意外的法務訴訟支出而出現了營業淨虧損。"
+      },
+      "mnemonic": "財報最常考名詞：profit and loss (損益)、at a loss (賠錢/不知所措)。",
+      "collocations": [
+        "net loss",
+        "loss of data"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_015",
+      "word": "modern",
+      "phonetic": "/ˈmɑːdərn/",
+      "pos": "adjective",
+      "meaning": [
+        "現代化的",
+        "新式的"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The corporate headquarters complex is outfitted with modern ergonomic workstations and meeting pods.",
+        "zh": "企業總部大樓園區配備了現代化的人體工學工作站與會議小間。"
+      },
+      "mnemonic": "先進設施描寫詞：modern equipment (現代化設備)、modern facilities (現代化設施)。",
+      "collocations": [
+        "modern facilities",
+        "modern technology"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_016",
+      "word": "pressure",
+      "phonetic": "/ˈprɛʃər/",
+      "pos": "noun",
+      "meaning": [
+        "壓力",
+        "緊迫"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The engineering team worked well under pressure to meet the tight product launch deadline.",
+        "zh": "工程團隊在沉重壓力下表現優異，如期達成了緊湊的新產品發布截止時限。"
+      },
+      "mnemonic": "抗壓能力履歷用語：work well under pressure (抗壓性高/能在壓力下良好工作)。",
+      "collocations": [
+        "under pressure",
+        "peer pressure"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": "press 壓 + -ure 名詞"
+    },
+    {
+      "id": "20261125_017",
+      "word": "bus",
+      "phonetic": "/bʌs/",
+      "pos": "noun",
+      "meaning": [
+        "公車",
+        "接駁巴士(shuttle bus)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "A complimentary hotel shuttle bus provides convenient passenger transportation to the airport terminals.",
+        "zh": "飯店免費接駁巴士提供前往機場航廈的便利旅客接送交通服務。"
+      },
+      "mnemonic": "多益接駁專車核心詞：shuttle bus (接駁巴士)、bus stop (公車站)。",
+      "collocations": [
+        "shuttle bus",
+        "bus stop"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_018",
+      "word": "treatment",
+      "phonetic": "/ˈtriːtmənt/",
+      "pos": "noun",
+      "meaning": [
+        "待遇",
+        "處理",
+        "醫療護理"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The enterprise travel lounge ensures that VIP corporate guests receive first-class treatment.",
+        "zh": "企業貴賓休息室確保每位企業貴賓旅客都能享受到第一流的尊爵待遇。"
+      },
+      "mnemonic": "待遇與廢棄物處理：equal treatment (平等待遇)、water treatment (水處理)。",
+      "collocations": [
+        "equal treatment",
+        "fair treatment"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_019",
+      "word": "conference",
+      "phonetic": "/ˈkɑːnfərəns/",
+      "pos": "noun",
+      "meaning": [
+        "會議",
+        "研討會",
+        "大會"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The annual international commercial conference will be hosted in the hotel grand auditorium.",
+        "zh": "年度國際商務研討會大會將在飯店宏偉大禮堂隆重舉辦。"
+      },
+      "mnemonic": "多益最高頻場景：conference call (電話會議)、conference room (會議室)。",
+      "collocations": [
+        "conference call",
+        "conference room"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "con- 一起",
+        "fer 攜帶",
+        "-ence 名詞 → 把意見帶到一起"
+      ]
+    },
+    {
+      "id": "20261125_020",
+      "word": "yourself",
+      "phonetic": "/jʊrˈsɛlf/",
+      "pos": "pronoun",
+      "meaning": [
+        "你自己",
+        "親自"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Please help yourself to complimentary coffee and bottled refreshments in the seminar lounge.",
+        "zh": "請在研討會休閒茶歇室隨意自取免費的咖啡與瓶裝茶點。"
+      },
+      "mnemonic": "社交招待常用客氣用語：help yourself to (請隨意自用)。",
+      "collocations": [
+        "help yourself",
+        "by yourself"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_021",
+      "word": "supply",
+      "phonetic": "/səˈplaɪ/",
+      "pos": "noun",
+      "meaning": [
+        "供應",
+        "用品物資(supplies)",
+        "提供(動詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The office administrator placed a bulk order for recycled stationery and printer paper supplies.",
+        "zh": "辦公室管理員大宗訂購了一批環保再生文具與印表機用紙用品物資。"
+      },
+      "mnemonic": "多益最重要的採購詞：office supplies (辦公用品)、supply chain (供應鏈)。",
+      "collocations": [
+        "office supplies",
+        "supply chain"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "sup- 在下 (sub-)",
+        "ply 填滿 → 從下補滿"
+      ]
+    },
+    {
+      "id": "20261125_022",
+      "word": "village",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "pos": "noun",
+      "meaning": [
+        "村莊",
+        "度假村休閒村"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The coastal resort village features private beach bungalows and championship golf facilities.",
+        "zh": "這座濱海休閒度假村設有專屬海灘獨棟小屋與錦標賽級高爾夫球場設施。"
+      },
+      "mnemonic": "度假勝地名詞：resort village (度假休閒村)。",
+      "collocations": [
+        "holiday village",
+        "resort village"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_023",
+      "word": "worth",
+      "phonetic": "/wɜːrθ/",
+      "pos": "adjective",
+      "meaning": [
+        "值得的",
+        "價值...的(介系詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Attending the industry networking summit is well worth the travel and registration investment.",
+        "zh": "出席這場產業人脈交流高峰會非常值得投入差旅與報名費的投資。"
+      },
+      "mnemonic": "值得做某事句型：well worth + V-ing (非常值得做...)。",
+      "collocations": [
+        "well worth",
+        "worth noting"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_024",
+      "word": "natural",
+      "phonetic": "/ˈnætʃrəl/",
+      "pos": "adjective",
+      "meaning": [
+        "天然的",
+        "自然的",
+        "合乎常理的"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Our personal care product line is formulated exclusively with certified organic natural ingredients.",
+        "zh": "我們的個人保養品系列完全採用經認證的有機天然原料配方調製而成。"
+      },
+      "mnemonic": "環保天然特色：natural ingredients (天然成分)、natural resources (天然資源)。",
+      "collocations": [
+        "natural resources",
+        "natural ingredients"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_025",
+      "word": "express",
+      "phonetic": "/ɪkˈsprɛs/",
+      "pos": "verb",
+      "meaning": [
+        "表達",
+        "快捷的(adj)",
+        "快遞(名詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Orders placed before noon qualify for guaranteed overnight express courier delivery service.",
+        "zh": "中午前完成的訂單可享有保證隔夜抵達的快捷快遞遞送服務。"
+      },
+      "mnemonic": "多益物流大考點：express delivery (快遞配送)；動詞 express concern (表達關切)。",
+      "collocations": [
+        "express delivery",
+        "express mail"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ex- 向外",
+        "press 壓 → 擠出來、表達"
+      ]
+    },
+    {
+      "id": "20261125_026",
+      "word": "indicate",
+      "phonetic": "/ˈɪndəkeɪt/",
+      "pos": "verb",
+      "meaning": [
+        "顯示",
+        "表明",
+        "指出"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Preliminary market survey results clearly indicate growing consumer demand for electric cars.",
+        "zh": "初步市場調查結果清楚地顯示出消費者對電動車的需求持續增長。"
+      },
+      "mnemonic": "多益閱讀題幹最愛問：What does the notice indicate? (通知中指出了什麼)。",
+      "collocations": [
+        "indicate that",
+        "clearly indicate"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "in- 向內",
+        "dic 說 → 指出"
+      ]
+    },
+    {
+      "id": "20261125_027",
+      "word": "attend",
+      "phonetic": "/əˈtɛnd/",
+      "pos": "verb",
+      "meaning": [
+        "參加",
+        "出席"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "All employees must attend the meeting.",
+        "zh": "超過五十人參加了研討會。"
+      },
+      "mnemonic": "attend a meeting。",
+      "collocations": [
+        "attend a meeting",
+        "attend a conference"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "at- 向 (ad-)",
+        "tend 伸展 → 向…伸出注意"
+      ]
+    },
+    {
+      "id": "20261125_028",
+      "word": "brother",
+      "phonetic": "/ˈbrʌðər/",
+      "pos": "noun",
+      "meaning": [
+        "兄弟",
+        "手足"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The corporate family business was founded by two entrepreneurial brothers over fifty years ago.",
+        "zh": "這家企業家族企業是由兩位具創業家精神的兄弟在五十多年前聯手創立。"
+      },
+      "mnemonic": "家族企業背景名詞：family-owned business。",
+      "collocations": [
+        "older brother",
+        "brother and sister"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_029",
+      "word": "investment",
+      "phonetic": "/ɪnˈvɛstmənt/",
+      "pos": "noun",
+      "meaning": [
+        "投資",
+        "投資項目"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The executive committee approved a major capital investment in green energy technology.",
+        "zh": "執行委員會核准了一項針對綠色能源科技的重大資本投資案。"
+      },
+      "mnemonic": "金融投資名詞：return on investment (投資報酬率/ROI)、capital investment (資本投資)。",
+      "collocations": [
+        "return on investment",
+        "capital investment"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "in- 在內",
+        "vest 衣服 → 給資金穿上衣服",
+        "-ment 名詞"
+      ]
+    },
+    {
+      "id": "20261125_030",
+      "word": "score",
+      "phonetic": "/skɔːr/",
+      "pos": "noun",
+      "meaning": [
+        "分數",
+        "評分",
+        "得分(動詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Our support center achieved the highest overall customer satisfaction score in company history.",
+        "zh": "我們的客服支援中心取得了公司創立以來整體客戶滿意度的最高評分。"
+      },
+      "mnemonic": "考核分數：satisfaction score (滿意度評分)、test score (測驗分數)。",
+      "collocations": [
+        "satisfaction score",
+        "high score"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_031",
+      "word": "organize",
+      "phonetic": "/ˈɔːrɡənaɪz/",
+      "pos": "verb",
+      "meaning": [
+        "籌辦",
+        "組織",
+        "整理"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The administrative committee worked tirelessly to organize the annual shareholder meeting.",
+        "zh": "行政籌備委員會不辭辛勞地工作，以籌辦年度股東大會。"
+      },
+      "mnemonic": "籌辦活動核心動詞：organize an event / organize a conference (籌辦活動/研討會)。",
+      "collocations": [
+        "organize an event",
+        "organize files"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "organ 組織",
+        "-ize 使成為"
+      ]
+    },
+    {
+      "id": "20261125_032",
+      "word": "trip",
+      "phonetic": "/trɪp/",
+      "pos": "noun",
+      "meaning": [
+        "差旅",
+        "行程",
+        "旅行"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The regional sales manager will be away on an official business trip to Chicago next week.",
+        "zh": "區域銷售經理下週將前往芝加哥進行公務出差行程。"
+      },
+      "mnemonic": "多益職場最重要出差名詞：business trip (出差)、round-trip (來回)。",
+      "collocations": [
+        "business trip",
+        "round trip"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_033",
+      "word": "beyond",
+      "phonetic": "/bɪˈjɑːnd/",
+      "pos": "preposition",
+      "meaning": [
+        "超越",
+        "在...之外"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Our customer care representatives consistently go above and beyond to satisfy client needs.",
+        "zh": "我們的客戶關懷專員始終竭盡所能、全力以赴以超越預期地滿足客戶需求。"
+      },
+      "mnemonic": "多益超高頻客服片語：go above and beyond (全力以赴/超越期待)。",
+      "collocations": [
+        "above and beyond",
+        "beyond control"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_034",
+      "word": "sleep",
+      "phonetic": "/sliːp/",
+      "pos": "verb",
+      "meaning": [
+        "睡覺",
+        "睡眠(名詞)"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "All luxury guest rooms are outfitted with premium soundproof windows to ensure a quiet sleep.",
+        "zh": "所有頂級豪華客房皆安裝有頂級隔音窗戶，以確保房客能享有寧靜安穩的睡眠。"
+      },
+      "mnemonic": "飯店住宿環境描寫字彙：get a good night's sleep (睡個好覺)。",
+      "collocations": [
+        "sound sleep",
+        "get some sleep"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_035",
+      "word": "fish",
+      "phonetic": "/fɪʃ/",
+      "pos": "noun",
+      "meaning": [
+        "魚類",
+        "海鮮"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The hotel seafood restaurant sources fresh fish daily from certified sustainable local fisheries.",
+        "zh": "該飯店海鮮餐廳每天向經認證的永續在地漁場採購新鮮魚貨。"
+      },
+      "mnemonic": "飯店宴飲海鮮菜單：fresh fish (鮮魚)、fish market (魚市場)。",
+      "collocations": [
+        "fresh fish",
+        "catch fish"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_036",
+      "word": "promise",
+      "phonetic": "/ˈprɑːmɪs/",
+      "pos": "verb",
+      "meaning": [
+        "承諾",
+        "保證",
+        "前景(名詞)"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Our corporate logistics team promises timely delivery of all express shipments nationwide.",
+        "zh": "我們的企業物流團隊承諾全國所有快捷包裹均能按時準點送達。"
+      },
+      "mnemonic": "企業承諾服務：promise to do (承諾做某事)、keep a promise (信守承諾)。",
+      "collocations": [
+        "keep a promise",
+        "promise to"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "pro- 向前",
+        "mis 送 → 送出的承諾"
+      ]
+    },
+    {
+      "id": "20261125_037",
+      "word": "potential",
+      "phonetic": "/pəˈtɛnʃəl/",
+      "pos": "adjective",
+      "meaning": [
+        "潛在的",
+        "潛力(名詞)"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Sales representatives distributed product sample kits to potential commercial clients at the expo.",
+        "zh": "業務代表在商展上向潛在企業客戶分發了產品樣品組。"
+      },
+      "mnemonic": "商機與人才評估：potential client / potential customer (潛在客戶)。",
+      "collocations": [
+        "potential client",
+        "great potential"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": "pot 能力 + -ential 形容詞"
+    },
+    {
+      "id": "20261125_038",
+      "word": "energy",
+      "phonetic": "/ˈɛnərdʒi/",
+      "pos": "noun",
+      "meaning": [
+        "能源",
+        "精力"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The factory installed rooftop solar panels to decrease commercial energy consumption expenses.",
+        "zh": "工廠安裝了屋頂太陽能板，以降低商業能源消耗開銷。"
+      },
+      "mnemonic": "環保永續大考點：energy consumption (能源消耗)、renewable energy (再生能源)。",
+      "collocations": [
+        "renewable energy",
+        "energy efficiency"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_039",
+      "word": "trouble",
+      "phonetic": "/ˈtrʌbəl/",
+      "pos": "noun",
+      "meaning": [
+        "麻煩",
+        "故障",
+        "困難"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Please contact our technical support hotline if you experience any trouble logging into the portal.",
+        "zh": "若您在登入系統入口網站時遇到任何麻煩困難，請撥打我們的技術支援專線。"
+      },
+      "mnemonic": "遇到困難高頻片語：have trouble doing (做...有困難)、troubleshoot (故障排除)。",
+      "collocations": [
+        "have trouble",
+        "trouble logging in"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261125_040",
+      "word": "relation",
+      "phonetic": "/rɪˈleɪʃən/",
+      "pos": "noun",
+      "meaning": [
+        "公關關係(relations)",
+        "關聯"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Maintaining harmonious public relations is vital for sustaining long-term investor confidence.",
+        "zh": "維護融洽的公共關係對於維繫投資人的長期信心至關重要。"
+      },
+      "mnemonic": "公關部專有名詞：public relations (PR, 公關)、customer relations (客戶關係)。",
+      "collocations": [
+        "public relations",
+        "customer relations"
+      ],
+      "reviewDates": [
+        "2026-11-26",
+        "2026-11-28",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-25"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "re- 回",
+        "lat 攜帶",
+        "-ion 名詞"
+      ]
+    },
+    {
+      "id": "20261222_001",
+      "word": "fuel",
+      "phonetic": "/ˈfjuːəl/",
+      "pos": "noun",
+      "meaning": [
+        "燃料",
+        "推動力",
+        "提供燃料/激發(動詞)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Airlines instituted a fuel surcharge to offset the rising price of aviation kerosene.",
+        "zh": "航空公司加收燃油附加費 (fuel surcharge) 以抵消航空煤油價格上漲的成本。"
+      },
+      "mnemonic": "fuel surcharge (燃油附加費) 或 fuel economy (燃油效益) 是差旅高頻詞彙。",
+      "collocations": [
+        "fuel surcharge",
+        "fuel efficiency"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_002",
+      "word": "expectation",
+      "phonetic": "/ˌekspekˈteɪʃn/",
+      "pos": "noun",
+      "meaning": [
+        "期望",
+        "預期",
+        "期待"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The new luxury electric car exceeded all market sales expectations during its first quarter.",
+        "zh": "這款全新豪華電動車在第一季度便超越了市場所有的銷售預期。"
+      },
+      "mnemonic": "ex- (外) + spect (看) + -ation -> 向外凝望指望 -> 預期、期望 (exceed expectations)。",
+      "collocations": [
+        "exceed expectations",
+        "meet expectations"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ex- 出/外",
+        "spect- 看",
+        "-ation 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261222_003",
+      "word": "employment",
+      "phonetic": "/ɪmˈplɔɪmənt/",
+      "pos": "noun",
+      "meaning": [
+        "就業",
+        "受僱",
+        "雇用合約"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Candidates must sign an official employment contract prior to beginning work.",
+        "zh": "求職人選在正式開始工作之前必須簽署正式的受僱合約。"
+      },
+      "mnemonic": "employ (雇用) + -ment -> 雇用狀態、受僱工作 (employment contract)。",
+      "collocations": [
+        "employment contract",
+        "employment opportunities"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "em/in- 進入",
+        "ploy/plic- 摺疊/捲入",
+        "-ment 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261222_004",
+      "word": "celebrate",
+      "phonetic": "/ˈselɪbreɪt/",
+      "pos": "verb",
+      "meaning": [
+        "慶祝",
+        "頌揚"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Staff will gather in the cafeteria to celebrate the company's twentieth anniversary.",
+        "zh": "全體同仁將齊聚員工餐廳共同慶祝公司成立二十週年。"
+      },
+      "mnemonic": "celebr (讚美/出名) + -ate -> 開香檳歡聚慶祝。",
+      "collocations": [
+        "celebrate an anniversary",
+        "celebrate success"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "celebr- 盛大/著名",
+        "-ate 動詞後綴"
+      ]
+    },
+    {
+      "id": "20261222_005",
+      "word": "sexual",
+      "phonetic": "/ˈsekʃuəl/",
+      "pos": "adjective",
+      "meaning": [
+        "性別的",
+        "性的"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The employee handbook includes explicit regulations regarding the prevention of sexual harassment.",
+        "zh": "員工手冊中載有防範性騷擾 (sexual harassment) 的明確規定。"
+      },
+      "mnemonic": "職場守則必備：sexual harassment prevention (防範性騷擾)。",
+      "collocations": [
+        "sexual harassment",
+        "prevent sexual misconduct"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_006",
+      "word": "shoulder",
+      "phonetic": "/ˈʃoʊldər/",
+      "pos": "noun",
+      "meaning": [
+        "肩膀",
+        "承擔(動詞)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The newly appointed manager must shoulder full responsibility for completing the project on schedule.",
+        "zh": "新任經理必須承擔起如期完成該專案的全部責任 (shoulder responsibility)。"
+      },
+      "mnemonic": "動詞常考 shoulder responsibility (挑起責任/擔當)。",
+      "collocations": [
+        "shoulder responsibility",
+        "shoulder the burden"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_007",
+      "word": "breath",
+      "phonetic": "/breθ/",
+      "pos": "noun",
+      "meaning": [
+        "呼吸",
+        "氣息"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The presenter took a deep breath before answering tough questions from financial journalists.",
+        "zh": "簡報者在回答財經記者提出的棘手提問前深吸了一口氣。"
+      },
+      "mnemonic": "take a deep breath (深呼吸一口氣)；注意名詞 breath 與動詞 breathe (/briːð/) 的拼字與發音差異。",
+      "collocations": [
+        "take a breath",
+        "out of breath"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_008",
+      "word": "increasingly",
+      "phonetic": "/ɪnˈkriːsɪŋli/",
+      "pos": "adverb",
+      "meaning": [
+        "漸漸地",
+        "日益",
+        "越來越"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Organizations are becoming increasingly reliant on automated artificial intelligence workflows.",
+        "zh": "各組織機構日益倚重自動化人工智慧工作流程。"
+      },
+      "mnemonic": "increase (增加) + -ing + -ly -> 越來越增加地 -> 日益、漸漸。",
+      "collocations": [
+        "increasingly important",
+        "increasingly popular"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "in- 進入",
+        "creas- 成長",
+        "-ly 副詞後綴"
+      ]
+    },
+    {
+      "id": "20261222_009",
+      "word": "import",
+      "phonetic": "/ˈɪmpɔːrt/",
+      "pos": "noun",
+      "meaning": [
+        "進口",
+        "進口品",
+        "輸入(動詞/ɪmˈpɔːrt/)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The government announced a reduction in import duties on critical medical supplies.",
+        "zh": "政府宣布調降關鍵醫療物資的進口關稅 (import duties)。"
+      },
+      "mnemonic": "im- (進入) + port (港口) -> 運進港口 -> 進口 (反義詞 export)。",
+      "collocations": [
+        "import duties",
+        "import goods"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "im- 入",
+        "port- 港口/攜帶"
+      ]
+    },
+    {
+      "id": "20261222_010",
+      "word": "bottle",
+      "phonetic": "/ˈbɑːtl/",
+      "pos": "noun",
+      "meaning": [
+        "瓶子",
+        "裝瓶(動詞)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A1"
+      ],
+      "example": {
+        "en": "The corporate cafeteria switched to providing beverages in recyclable glass bottles.",
+        "zh": "員工餐廳改為以可回收玻璃瓶提供飲料。"
+      },
+      "mnemonic": "bottled water (瓶裝水) 為會議及差旅必備字彙。",
+      "collocations": [
+        "bottle of water",
+        "bottled water"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_011",
+      "word": "ourselves",
+      "phonetic": "/ɑːrˈselvz/",
+      "pos": "pronoun",
+      "meaning": [
+        "我們自己"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A1"
+      ],
+      "example": {
+        "en": "We must prepare ourselves thoroughly before entering the contract negotiation with the supplier.",
+        "zh": "在與該供應商進行合約談判前，我們必須做好充分的準備。"
+      },
+      "mnemonic": "our + selves (反身代名詞：我們自己)。",
+      "collocations": [
+        "by ourselves",
+        "prepare ourselves"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_012",
+      "word": "sheet",
+      "phonetic": "/ʃiːt/",
+      "pos": "noun",
+      "meaning": [
+        "一張紙",
+        "試算表",
+        "床單",
+        "薄板"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Please reference the financial balance sheet attached to the quarterly dividend report.",
+        "zh": "請參閱季度股利報告所附的財務資產負債表 (balance sheet)。"
+      },
+      "mnemonic": "balance sheet (資產負債表) 或 spreadsheet (試算表) 為商務財務關鍵字。",
+      "collocations": [
+        "balance sheet",
+        "sign-in sheet"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_013",
+      "word": "engine",
+      "phonetic": "/ˈendʒɪn/",
+      "pos": "noun",
+      "meaning": [
+        "引擎",
+        "發動機",
+        "搜尋引擎"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Our digital marketing team optimizes web content to achieve higher search engine rankings.",
+        "zh": "我們的數位行銷團隊對網頁內容進行最佳化，以爭取更高的搜尋引擎 (search engine) 排名。"
+      },
+      "mnemonic": "search engine (搜尋引擎) 或 aircraft engine (飛機發動機)。",
+      "collocations": [
+        "search engine",
+        "engine trouble"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "gen- 生產/產生"
+      ]
+    },
+    {
+      "id": "20261222_014",
+      "word": "cast",
+      "phonetic": "/kæst/",
+      "pos": "verb",
+      "meaning": [
+        "投票",
+        "投射",
+        "鑄造",
+        "演員陣容(名詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Shareholders are invited to cast their votes online regarding the proposed board nominees.",
+        "zh": "誠摯邀請股東針對提議的董事會候選人進行線上投票 (cast votes)。"
+      },
+      "mnemonic": "cast a vote (投票表決) 是公司股東會常考搭配。",
+      "collocations": [
+        "cast a vote",
+        "cast doubt"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_015",
+      "word": "notion",
+      "phonetic": "/ˈnoʊʃn/",
+      "pos": "noun",
+      "meaning": [
+        "概念",
+        "想法",
+        "見解"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The keynote speaker challenged the traditional notion that remote work reduces overall productivity.",
+        "zh": "專題演講人挑戰了「遠端工作會降低整體生產力」的傳統觀念。"
+      },
+      "mnemonic": "not- (知道/標記) + -ion -> 腦海中的認知想法 -> 觀念、見解。",
+      "collocations": [
+        "traditional notion",
+        "reject the notion"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "not- 知道/記號",
+        "-ion 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261222_016",
+      "word": "conservative",
+      "phonetic": "/kənˈsɜːrvətɪv/",
+      "pos": "adjective",
+      "meaning": [
+        "保守的",
+        "謹慎穩健的",
+        "守舊的"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The chief financial officer adopted a conservative revenue forecast to avoid cash shortfall.",
+        "zh": "財務長採用了保守謹慎的營收預測，以避免出現現金短缺。"
+      },
+      "mnemonic": "con- (共同) + serv (保留/保護) + -ative -> 力求保住不冒險的 -> 保守穩健的。",
+      "collocations": [
+        "conservative estimate",
+        "conservative approach"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "con- 共同",
+        "serv- 保存/服務",
+        "-ative 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261222_017",
+      "word": "journey",
+      "phonetic": "/ˈdʒɜːrni/",
+      "pos": "noun",
+      "meaning": [
+        "旅程",
+        "行程",
+        "歷程"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Optimizing the end-to-end customer journey is essential for increasing subscriber retention rates.",
+        "zh": "最佳化端到端客戶歷程 (customer journey) 對提升訂戶留存率至關重要。"
+      },
+      "mnemonic": "法語 jour (天/一日之行) -> 行程、客戶歷程 (customer journey)。",
+      "collocations": [
+        "customer journey",
+        "safe journey"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "journ- 日/天"
+      ]
+    },
+    {
+      "id": "20261222_018",
+      "word": "opposition",
+      "phonetic": "/ˌɑːpəˈzɪʃn/",
+      "pos": "noun",
+      "meaning": [
+        "反對",
+        "阻力",
+        "對手"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The proposed merger faced stiff opposition from consumer advocacy groups and regulators.",
+        "zh": "該併購提案遭到了消費者權益保護團體與監管機構的強烈反對。"
+      },
+      "mnemonic": "op- (對面/反對) + posit (放置) + -ion -> 站在對立面 -> 反對、阻力。",
+      "collocations": [
+        "face opposition",
+        "stiff opposition"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "op- 相反",
+        "posit- 放置",
+        "-ion 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261222_019",
+      "word": "relief",
+      "phonetic": "/rɪˈliːf/",
+      "pos": "noun",
+      "meaning": [
+        "緩解",
+        "減輕",
+        "救濟",
+        "寬慰"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The newly legislated corporate tax relief package will significantly benefit small enterprise startups.",
+        "zh": "新立法的企業稅務減免方案 (tax relief) 將使眾多小型新創企業大幅受惠。"
+      },
+      "mnemonic": "re- (再) + lief/lev (舉起/減輕) -> 減輕負擔 -> 緩解、減免救濟。",
+      "collocations": [
+        "tax relief",
+        "sigh of relief"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "re- 再次",
+        "lev- 舉起/輕"
+      ]
+    },
+    {
+      "id": "20261222_020",
+      "word": "debt",
+      "phonetic": "/det/",
+      "pos": "noun",
+      "meaning": [
+        "債務",
+        "借款",
+        "負債"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The enterprise restructured its long-term commercial debt to secure lower borrowing interest rates.",
+        "zh": "該企業重組了其長期商業債務，以取得更優惠的借款利率。"
+      },
+      "mnemonic": "deb- (欠欠) -> 欠下的款項 (注意 b 不發音！)。",
+      "collocations": [
+        "debt repayment",
+        "in debt"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "deb/du- 欠/欠負"
+      ]
+    },
+    {
+      "id": "20261222_021",
+      "word": "honor",
+      "phonetic": "/ˈɑːnər/",
+      "pos": "verb",
+      "meaning": [
+        "兌現",
+        "履行",
+        "表彰",
+        "榮譽(名詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The retailer guarantees that all stores will honor expired coupons through the end of this month.",
+        "zh": "該零售商保證所有門市在月底前均會兌現承兌 (honor) 已過期的優惠券。"
+      },
+      "mnemonic": "多益常考動詞用法：honor a contract (履行合約)、honor a warranty/coupon (兌現保固/折價券)。",
+      "collocations": [
+        "honor a contract",
+        "in honor of"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "honor- 尊敬/崇敬"
+      ]
+    },
+    {
+      "id": "20261222_022",
+      "word": "outcome",
+      "phonetic": "/ˈaʊtkʌm/",
+      "pos": "noun",
+      "meaning": [
+        "結果",
+        "成效",
+        "成果"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Executive directors expressed satisfaction with the positive financial outcome of the negotiations.",
+        "zh": "執行董事對本次談判取得的正向財務成果表示滿意。"
+      },
+      "mnemonic": "out (出來) + come (來) -> 走出來的最終情況 -> 結果、成效。",
+      "collocations": [
+        "successful outcome",
+        "desired outcome"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_023",
+      "word": "blame",
+      "phonetic": "/bleɪm/",
+      "pos": "verb",
+      "meaning": [
+        "歸咎於",
+        "責怪",
+        "責任(名詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The logistics director did not blame warehouse staff for shipping delays caused by severe blizzards.",
+        "zh": "物流主管並未將猛烈暴風雪造成的出貨延遲歸咎於倉儲同仁。"
+      },
+      "mnemonic": "blame A for B (把 B 歸咎責怪於 A)；take the blame (承擔責任)。",
+      "collocations": [
+        "blame somebody for",
+        "take the blame"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_024",
+      "word": "explanation",
+      "phonetic": "/ˌekspləˈneɪʃn/",
+      "pos": "noun",
+      "meaning": [
+        "解釋",
+        "說明",
+        "解析"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The airline customer desk offered a detailed explanation and travel vouchers for the flight cancellation.",
+        "zh": "航空公司客服櫃檯針對航班取消提供了詳細說明並發放差旅代金券。"
+      },
+      "mnemonic": "explain (解釋) -> ex- (出) + plan (平坦/清楚) + -ation -> 攤平說清楚 -> 解釋說明。",
+      "collocations": [
+        "detailed explanation",
+        "clear explanation"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ex- 出",
+        "plan- 平坦",
+        "-ation 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261222_025",
+      "word": "arise",
+      "phonetic": "/əˈraɪz/",
+      "pos": "verb",
+      "meaning": [
+        "發生",
+        "產生",
+        "出現"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Should any technical difficulties arise during the live webinar, please alert the host immediately.",
+        "zh": "若在線上研討會直播進行時出現任何技術問題，請立即通知主持人。"
+      },
+      "mnemonic": "a- (加強) + rise (升起) -> 冒出來、發生 (should problems arise)。",
+      "collocations": [
+        "problems arise",
+        "arise from"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "rise- 升起"
+      ]
+    },
+    {
+      "id": "20261222_026",
+      "word": "musical",
+      "phonetic": "/ˈmjuːzɪkl/",
+      "pos": "noun",
+      "meaning": [
+        "音樂劇",
+        "音樂的(形容詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Corporate sponsors received complimentary premier tickets to the hit Broadway musical.",
+        "zh": "企業贊助商獲贈了熱門百老匯音樂劇的免費首映尊榮門票。"
+      },
+      "mnemonic": "music (音樂) + -al -> 音樂的；名詞專指百老匯音樂劇。",
+      "collocations": [
+        "Broadway musical",
+        "musical performance"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "mus- 繆思/音樂",
+        "-al 形容詞/名詞後綴"
+      ]
+    },
+    {
+      "id": "20261222_027",
+      "word": "recover",
+      "phonetic": "/rɪˈkʌvər/",
+      "pos": "verb",
+      "meaning": [
+        "恢復",
+        "復甦",
+        "找回",
+        "挽回"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Tourism revenues are projected to recover fully to pre-pandemic benchmarks by next year.",
+        "zh": "觀光旅遊收益預估將於明年全面恢復至疫情前的基準水準。"
+      },
+      "mnemonic": "re- (再) + cover (覆蓋/獲得) -> 重新獲得 -> 復甦、挽回損失。",
+      "collocations": [
+        "recover losses",
+        "recover from"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "re- 再次",
+        "cuper/cap- 拿取"
+      ]
+    },
+    {
+      "id": "20261222_028",
+      "word": "dad",
+      "phonetic": "/dæd/",
+      "pos": "noun",
+      "meaning": [
+        "爸爸",
+        "父親"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A1"
+      ],
+      "example": {
+        "en": "The employee assistance program offers dedicated counseling support for working moms and dads.",
+        "zh": "員工協助方案 (EAP) 為在職為人父母的員工提供專門的諮詢支持。"
+      },
+      "mnemonic": "職場家庭平衡福利方案常見名詞。",
+      "collocations": [
+        "stay-at-home dad",
+        "working dad"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_029",
+      "word": "stretch",
+      "phonetic": "/stretʃ/",
+      "pos": "verb",
+      "meaning": [
+        "延伸",
+        "伸展",
+        "一段時間/路程(名詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Staff members are encouraged to take brief breaks to stand and stretch throughout the workday.",
+        "zh": "鼓勵同仁在工作時間內適度短暫休息，起身進行伸展放鬆。"
+      },
+      "mnemonic": "stretch goal (具挑戰性的延伸目標) 或物理上的伸展活動。",
+      "collocations": [
+        "stretch goal",
+        "stretch break"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_030",
+      "word": "declare",
+      "phonetic": "/dɪˈkler/",
+      "pos": "verb",
+      "meaning": [
+        "申報",
+        "宣布",
+        "聲明"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "International air travelers must declare all commercial merchandise exceeding duty-free allowances.",
+        "zh": "國際航空旅客必須向海關申報所有超過免稅額度的商業商品 (declare goods)。"
+      },
+      "mnemonic": "de- (加強) + clar (清楚) -> 公開講清楚 -> 海關申報、正式宣布。",
+      "collocations": [
+        "declare goods",
+        "declare a dividend"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "de- 完全",
+        "clar- 清楚"
+      ]
+    },
+    {
+      "id": "20261222_031",
+      "word": "retire",
+      "phonetic": "/rɪˈtaɪər/",
+      "pos": "verb",
+      "meaning": [
+        "退休",
+        "退役"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The senior manufacturing supervisor decided to retire after thirty-five years of dedicated service.",
+        "zh": "這位資深製造主管在奉獻服務了三十五年之後決定光榮退休。"
+      },
+      "mnemonic": "re- (回) + tire (拉/走開) -> 從職場抽身回到生活 -> 退休。",
+      "collocations": [
+        "plan to retire",
+        "retire from"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "re- 再次",
+        "tir- 拉/抽出"
+      ]
+    },
+    {
+      "id": "20261222_032",
+      "word": "tiny",
+      "phonetic": "/ˈtaɪni/",
+      "pos": "adjective",
+      "meaning": [
+        "微小的",
+        "極小的"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Microchip fabrication requires assembling millions of tiny transistors onto silicone wafers.",
+        "zh": "微晶片製造需要在矽晶圓上組裝數以百萬計的微小電晶體。"
+      },
+      "mnemonic": "形容零件、缺陷或份額極其微小 (tiny flaw, tiny microchip)。",
+      "collocations": [
+        "tiny fraction",
+        "tiny scratch"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_033",
+      "word": "careful",
+      "phonetic": "/ˈkerfl/",
+      "pos": "adjective",
+      "meaning": [
+        "仔細的",
+        "謹慎的",
+        "小心的"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "After careful consideration of all vendor bids, the committee chose the lowest quote.",
+        "zh": "在對所有廠商投標進行仔細謹慎的考量後，委員會選擇了報價最低者。"
+      },
+      "mnemonic": "care (注意) + -ful (充滿) -> 充滿審慎的 (careful consideration)。",
+      "collocations": [
+        "careful consideration",
+        "careful examination"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "care- 關心/注意",
+        "-ful 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261222_034",
+      "word": "suitable",
+      "phonetic": "/ˈsuːtəbl/",
+      "pos": "adjective",
+      "meaning": [
+        "適合的",
+        "合宜的",
+        "適任的"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The recruitment agency identified three highly suitable candidates for the regional sales director position.",
+        "zh": "該招募獵人頭公司甄選出了三位非常合適勝任區域業務總監職缺的人選。"
+      },
+      "mnemonic": "suit (配合/套裝) + -able -> 能搭配適合的 -> 適合的、適任的 (suitable for)。",
+      "collocations": [
+        "suitable for",
+        "suitable candidate"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "suit/sequ- 跟隨/相合",
+        "-able 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261222_035",
+      "word": "native",
+      "phonetic": "/ˈneɪtɪv/",
+      "pos": "adjective",
+      "meaning": [
+        "本國的",
+        "母語的",
+        "當地的",
+        "本地人(名詞)"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The corporate translation agency requires all technical editors to be native English speakers.",
+        "zh": "這家企業翻譯公司要求所有技術編輯人員均必須以英語為母語 (native English speaker)。"
+      },
+      "mnemonic": "nat- (出生) + -ive -> 本地出生的、母語的 (native speaker)。",
+      "collocations": [
+        "native speaker",
+        "native language"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "nat- 出生",
+        "-ive 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261222_036",
+      "word": "fruit",
+      "phonetic": "/fruːt/",
+      "pos": "noun",
+      "meaning": [
+        "水果",
+        "成果",
+        "收益"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A1"
+      ],
+      "example": {
+        "en": "Years of relentless research and development finally bore fruit with a breakthrough patent.",
+        "zh": "經過多年不懈的研發努力，這項突破性專利終於開花結果結出成果 (bear fruit)。"
+      },
+      "mnemonic": "bear fruit (結出豐碩成果) 是商務成果報導必考成語搭配。",
+      "collocations": [
+        "bear fruit",
+        "fresh fruit"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "fruct/fruit- 享受/結果實"
+      ]
+    },
+    {
+      "id": "20261222_037",
+      "word": "analyze",
+      "phonetic": "/ˈænəlaɪz/",
+      "pos": "verb",
+      "meaning": [
+        "分析",
+        "解析",
+        "研析"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Business intelligence consultants analyze large volumes of consumer transaction metrics daily.",
+        "zh": "商業智慧顧問每天分析大量消費者交易數據指標。"
+      },
+      "mnemonic": "ana- (向上/徹底) + lyze (解開/鬆開) -> 徹底拆解剖析 -> 分析。",
+      "collocations": [
+        "analyze data",
+        "analyze trends"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ana- 徹底",
+        "lys/lyz- 解開/分解"
+      ]
+    },
+    {
+      "id": "20261222_038",
+      "word": "witness",
+      "phonetic": "/ˈwɪtnəs/",
+      "pos": "verb",
+      "meaning": [
+        "目睹",
+        "見證",
+        "證人(名詞)"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The renewable clean energy sector witnessed exponential investment growth over the past three fiscal years.",
+        "zh": "再生綠能產業在過去三個財政年度見證了指數級的投資增長。"
+      },
+      "mnemonic": "wit (智慧/知曉) + -ness -> 親眼知曉情況的人或過程 -> 見證、證人。",
+      "collocations": [
+        "witness growth",
+        "expert witness"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_039",
+      "word": "mail",
+      "phonetic": "/meɪl/",
+      "pos": "noun",
+      "meaning": [
+        "郵件",
+        "郵遞",
+        "寄出(動詞)"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A1"
+      ],
+      "example": {
+        "en": "Please mail the original signed contract documents directly to the corporate accounting office.",
+        "zh": "請將簽署蓋章後的合約正本文件直接郵寄至企業會計辦公室。"
+      },
+      "mnemonic": "direct mail (直效郵件廣告) 或 certified mail (掛號郵件)。",
+      "collocations": [
+        "direct mail",
+        "certified mail"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261222_040",
+      "word": "terrible",
+      "phonetic": "/ˈterəbl/",
+      "pos": "adjective",
+      "meaning": [
+        "糟糕的",
+        "嚴重的",
+        "可怕的"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "A terrible network connectivity outage prevented the support team from accessing remote tickets.",
+        "zh": "一場嚴重的網路連線中斷事故使支援團隊無法存取遠端客服工單。"
+      },
+      "mnemonic": "terr- (恐懼/害怕) + -ible -> 令人感到可怕糟糕的 (terrible mistake)。",
+      "collocations": [
+        "terrible mistake",
+        "terrible weather"
+      ],
+      "reviewDates": [
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-21"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "terr- 驚嚇/恐懼",
+        "-ible 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261224_001",
+      "word": "reduction",
+      "phonetic": "/rɪˈdʌkʃn/",
+      "pos": "noun",
+      "meaning": [
+        "降低",
+        "減少",
+        "縮減",
+        "折扣"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Implementing lean manufacturing methodologies led to a twenty percent reduction in factory scrap waste.",
+        "zh": "推行精實生產方法使工廠報廢廢料大幅降低減少了百分之二十 (reduction in)。"
+      },
+      "mnemonic": "re- (回) + duct (引導) + -ion -> 引導往回縮減 -> 降低、削減 (cost reduction)。",
+      "collocations": [
+        "cost reduction",
+        "price reduction"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "re- 回/再次",
+        "duct- 引導",
+        "-ion 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261224_002",
+      "word": "reserve",
+      "phonetic": "/rɪˈzɜːrv/",
+      "pos": "verb",
+      "meaning": [
+        "預訂",
+        "保留",
+        "儲備金(名詞)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Travelers must reserve their round-trip high-speed rail tickets at least forty-eight hours in advance.",
+        "zh": "旅客必須至少提前四十八小時預訂往返高鐵車票 (reserve tickets)。"
+      },
+      "mnemonic": "re- (再/後) + serv (留住/保存) -> 提前把位子留起來 -> 預約預訂、儲備。",
+      "collocations": [
+        "reserve a seat",
+        "cash reserves"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "re- 再次/向後",
+        "serv- 保存/服務"
+      ]
+    },
+    {
+      "id": "20261224_003",
+      "word": "bore",
+      "phonetic": "/bɔːr/",
+      "pos": "verb",
+      "meaning": [
+        "使厭煩",
+        "鑽孔",
+        "承載(bear過去式)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The corporate compliance video was streamlined to ensure it would not bore newly hired employees.",
+        "zh": "這支企業法令遵循培訓影片進行了精簡，以確保不會令新進員工感到枯燥厭煩。"
+      },
+      "mnemonic": "bore (使無聊)，形容詞為 boring；在工程上亦可指鑽孔 (bore a hole)。",
+      "collocations": [
+        "bore a hole",
+        "bore to death"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_004",
+      "word": "mission",
+      "phonetic": "/ˈmɪʃn/",
+      "pos": "noun",
+      "meaning": [
+        "使命",
+        "任務",
+        "宗旨"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The enterprise published a revised corporate mission statement emphasizing sustainability and inclusivity.",
+        "zh": "該企業發布了一份強調永續性與多元包容的新版企業使命宣言 (mission statement)。"
+      },
+      "mnemonic": "miss (送出) + -ion -> 被指派送去達成的神聖職責 -> 使命宗旨 (mission statement)。",
+      "collocations": [
+        "mission statement",
+        "trade mission"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "miss/mit- 送出",
+        "-ion 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261224_005",
+      "word": "somehow",
+      "phonetic": "/ˈsʌmhaʊ/",
+      "pos": "adverb",
+      "meaning": [
+        "設法",
+        "以某種方式",
+        "不知怎麼地"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Despite major supply chain disruptions, the team somehow managed to deliver all orders on time.",
+        "zh": "儘管遭遇嚴重的供應鏈中斷，該團隊依然想方設法 (somehow managed to) 如期完成了所有訂單的交付。"
+      },
+      "mnemonic": "some (某種) + how (方式) -> 不論用何種方式、設法。",
+      "collocations": [
+        "somehow manage",
+        "somehow different"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_006",
+      "word": "tone",
+      "phonetic": "/toʊn/",
+      "pos": "noun",
+      "meaning": [
+        "語氣",
+        "色調",
+        "基調",
+        "音調"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Customer support emails must maintain an empathetic and professional tone at all times.",
+        "zh": "客戶服務電子郵件必須隨時保持具同理心且專業的溝通語氣 (professional tone)。"
+      },
+      "mnemonic": "professional tone (專業語氣) 或 set the tone (定下基調)。",
+      "collocations": [
+        "professional tone",
+        "set the tone"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ton- 聲音/伸展"
+      ]
+    },
+    {
+      "id": "20261224_007",
+      "word": "neighborhood",
+      "phonetic": "/ˈneɪbərhʊd/",
+      "pos": "noun",
+      "meaning": [
+        "鄰近地區",
+        "社區",
+        "街坊"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The corporate headquarters is situated in a vibrant commercial neighborhood with numerous cafes.",
+        "zh": "該企業總部坐落於一個咖啡館林立、充滿活力的商業街區 (commercial neighborhood)。"
+      },
+      "mnemonic": "neighbor (鄰居) + -hood (狀態/區域) -> 鄰里社區街區。",
+      "collocations": [
+        "commercial neighborhood",
+        "residential neighborhood"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_008",
+      "word": "passenger",
+      "phonetic": "/ˈpæsɪndʒər/",
+      "pos": "noun",
+      "meaning": [
+        "乘客",
+        "旅客"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Airline personnel assisted elderly passengers with boarding passes and wheelchair transfers.",
+        "zh": "航空地勤人員協助年長旅客處理登機證與輪椅接駁轉乘。"
+      },
+      "mnemonic": "pass (通過) + -enger -> 行程經過的旅人 -> 乘客。",
+      "collocations": [
+        "airline passenger",
+        "passenger terminal"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "pass- 步/走過"
+      ]
+    },
+    {
+      "id": "20261224_009",
+      "word": "justice",
+      "phonetic": "/ˈdʒʌstɪs/",
+      "pos": "noun",
+      "meaning": [
+        "公平",
+        "正義",
+        "司法審判"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Corporate governance guidelines ensure fairness and equal economic justice for minority shareholders.",
+        "zh": "公司治理準則確保了對少數股東的公平原則與平等的經濟正義。"
+      },
+      "mnemonic": "just (公正的) + -ice -> 公平正義；do justice to (充分展現/發揮)。",
+      "collocations": [
+        "do justice to",
+        "criminal justice"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "just/jur- 法律/正義",
+        "-ice 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261224_010",
+      "word": "phase",
+      "phonetic": "/feɪz/",
+      "pos": "noun",
+      "meaning": [
+        "階段",
+        "時期",
+        "分期實施(動詞)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The second phase of the software deployment involves onboarding European retail branches.",
+        "zh": "軟體部署的第二階段 (second phase) 涵蓋了歐洲零售分店的系統導入。"
+      },
+      "mnemonic": "phase 1 / phase 2 (第一/第二階段)；phase in / phase out (逐步引進/逐步淘汰)。",
+      "collocations": [
+        "initial phase",
+        "phase out"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_011",
+      "word": "thin",
+      "phonetic": "/θɪn/",
+      "pos": "adjective",
+      "meaning": [
+        "薄的",
+        "細微的",
+        "微薄的"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Discount department retailers operate on razor-thin profit margins to stay competitive.",
+        "zh": "折扣百貨零售商依靠極為微薄的利潤率 (thin profit margins) 運作以維持競爭優勢。"
+      },
+      "mnemonic": "razor-thin profit margin (微薄利潤率) 是多益財經閱讀必考成語搭配。",
+      "collocations": [
+        "thin profit margin",
+        "thin line"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_012",
+      "word": "rush",
+      "phonetic": "/rʌʃ/",
+      "pos": "noun",
+      "meaning": [
+        "匆忙",
+        "熱潮",
+        "急件(形容詞)",
+        "匆匆前行(動詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Clients can pay an expedited surcharge for rush delivery of custom promotional gifts.",
+        "zh": "客戶可支付額外急件加價費，以便享有客製化宣傳禮品的急件快遞 (rush delivery)。"
+      },
+      "mnemonic": "rush hour (交通尖峰時間) 或 rush order / rush delivery (急件訂單/快件)。",
+      "collocations": [
+        "rush hour",
+        "rush delivery"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_013",
+      "word": "formal",
+      "phonetic": "/ˈfɔːrml/",
+      "pos": "adjective",
+      "meaning": [
+        "正式的",
+        "正規的",
+        "合乎禮儀的"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Both enterprises entered into a formal legally binding partnership agreement yesterday.",
+        "zh": "兩家企業昨日簽署了一份正式且具法律約束力的合夥夥伴協議 (formal agreement)。"
+      },
+      "mnemonic": "form (形式/表格) + -al -> 講究正式形式的 -> 正式的 (formal attire/contract)。",
+      "collocations": [
+        "formal agreement",
+        "formal attire"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "form- 形狀/形式",
+        "-al 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261224_014",
+      "word": "religion",
+      "phonetic": "/rɪˈlɪdʒən/",
+      "pos": "noun",
+      "meaning": [
+        "宗教",
+        "信仰"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Company employment policies strictly prohibit discrimination based on race, gender, or religion.",
+        "zh": "公司聘僱規範嚴厲禁止基於種族、性別或宗教信仰 (religion) 的歧視行為。"
+      },
+      "mnemonic": "多益職場平等與人資守則核心詞彙 (regardless of race, creed, or religion)。",
+      "collocations": [
+        "freedom of religion",
+        "prohibit discrimination by religion"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "re- 再/回",
+        "lig- 綁定",
+        "-ion 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261224_015",
+      "word": "reject",
+      "phonetic": "/rɪˈdʒekt/",
+      "pos": "verb",
+      "meaning": [
+        "拒絕",
+        "駁回",
+        "不合格品(名詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The purchasing committee decided to reject the vendor's proposal due to inflated licensing fees.",
+        "zh": "採購委員會因報價授權費過高，決定駁回拒絕該廠商的提案 (reject proposal)。"
+      },
+      "mnemonic": "re- (回/反) + ject (拋擲) -> 扔回去不接受 -> 駁回、拒絕。",
+      "collocations": [
+        "reject a proposal",
+        "reject an offer"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "re- 回/反",
+        "ject- 投擲"
+      ]
+    },
+    {
+      "id": "20261224_016",
+      "word": "latter",
+      "phonetic": "/ˈlætər/",
+      "pos": "adjective",
+      "meaning": [
+        "後者的",
+        "後半期的",
+        "後者(代名詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Between investing in office renovation and upgrading cloud servers, the board chose the latter.",
+        "zh": "在投資辦公室裝潢與升級雲端伺服器兩者之間，董事會選擇了後者 (chose the latter)。"
+      },
+      "mnemonic": "the former (前者) 與 the latter (後者) 是商務書信與報告中極為經典的對照用法。",
+      "collocations": [
+        "the former the latter",
+        "the latter option"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_017",
+      "word": "plate",
+      "phonetic": "/pleɪt/",
+      "pos": "noun",
+      "meaning": [
+        "盤子",
+        "金屬板",
+        "車牌",
+        "工作滿檔(比喻)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The project manager has a lot on her plate while preparing for next month's international product launch.",
+        "zh": "在籌備下個月的國際新產品上市發表會之際，專案經理手頭事務繁多工作滿檔 (a lot on one's plate)。"
+      },
+      "mnemonic": "have a lot on one's plate (手頭有一大堆工作待辦) 是職場聽力閱讀核心口語片語。",
+      "collocations": [
+        "a lot on one's plate",
+        "license plate"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_018",
+      "word": "ban",
+      "phonetic": "/bæn/",
+      "pos": "verb",
+      "meaning": [
+        "禁止",
+        "禁令(名詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Building safety management enacted an absolute ban on smoking anywhere within the facility.",
+        "zh": "大樓安全管理處頒布了一項全廠區範圍內絕對禁止吸菸的嚴格禁令 (ban on smoking)。"
+      },
+      "mnemonic": "ban on (對...發布禁令)；lift the ban (解除禁令)。",
+      "collocations": [
+        "ban on smoking",
+        "lift the ban"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_019",
+      "word": "steal",
+      "phonetic": "/stiːl/",
+      "pos": "verb",
+      "meaning": [
+        "偷竊",
+        "抄襲",
+        "極便宜好康之物(名詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Purchasing premium ergonomic office chairs at a fifty percent clearance discount was an absolute steal.",
+        "zh": "以五折清倉特價買下高級人體工學辦公椅簡直是太超值划算了 (an absolute steal)。"
+      },
+      "mnemonic": "口語及廣告常形容買得極便宜、撿到大便宜：That price is a steal!",
+      "collocations": [
+        "absolute steal",
+        "steal information"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_020",
+      "word": "protest",
+      "phonetic": "/prəˈtest/",
+      "pos": "verb",
+      "meaning": [
+        "抗議",
+        "反對",
+        "抗議活動(名詞/ˈproʊtest/)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Residents gathered outside city hall to protest the proposed rezoning of green community parkland.",
+        "zh": "居民聚集在市政廳外，抗議綠地社區公園預定重新分區劃分的議案。"
+      },
+      "mnemonic": "pro- (公開向前) + test (見證/證明) -> 當眾公開作證表達不滿 -> 抗議。",
+      "collocations": [
+        "peaceful protest",
+        "protest against"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "pro- 向前",
+        "test- 作證/證明"
+      ]
+    },
+    {
+      "id": "20261224_021",
+      "word": "index",
+      "phonetic": "/ˈɪndeks/",
+      "pos": "noun",
+      "meaning": [
+        "指數",
+        "索引",
+        "編入索引(動詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The consumer price index rose marginally by zero point three percent during the previous quarter.",
+        "zh": "消費者物價指數 (consumer price index, CPI) 在上一季度微幅上升了百分之零點三。"
+      },
+      "mnemonic": "in- (指示) + dex (手指/指出) -> 指向標準數值的指標 -> 指數 (consumer price index)。",
+      "collocations": [
+        "consumer price index",
+        "stock market index"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "in- 內/指示",
+        "dic/dex- 說/指示"
+      ]
+    },
+    {
+      "id": "20261224_022",
+      "word": "sad",
+      "phonetic": "/sæd/",
+      "pos": "adjective",
+      "meaning": [
+        "遺憾的",
+        "悲傷的",
+        "令人惋惜的"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A1"
+      ],
+      "example": {
+        "en": "It is with sad regret that the executive committee announces the sudden passing of our founder.",
+        "zh": "執行委員會懷著沉痛惋惜的心情宣布我們創辦人不幸與世長辭的消息。"
+      },
+      "mnemonic": "商務書信悼詞或致哀公告常用詞彙。",
+      "collocations": [
+        "sad news",
+        "with sad regret"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_023",
+      "word": "circle",
+      "phonetic": "/ˈsɜːrkl/",
+      "pos": "noun",
+      "meaning": [
+        "圓圈",
+        "圈子",
+        "界別",
+        "圈出(動詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The keynote speaker is widely recognized throughout international financial and investment circles.",
+        "zh": "專題主講人在國際金融與投資界 (investment circles) 享有廣泛崇高的聲譽。"
+      },
+      "mnemonic": "business circles / financial circles (商界/金融界) 指具有共同興趣背景的專業圈子。",
+      "collocations": [
+        "business circles",
+        "circle back"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_024",
+      "word": "helpful",
+      "phonetic": "/ˈhelpfl/",
+      "pos": "adjective",
+      "meaning": [
+        "有幫助的",
+        "有益的",
+        "樂於助人的"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The IT support specialist provided helpful troubleshooting tips to resolve the database login issue.",
+        "zh": "資訊支援專員提供了非常有幫助的除錯建議，順利排解了資料庫登入問題。"
+      },
+      "mnemonic": "help (幫助) + -ful (充滿) -> 充滿助益的 (helpful advice/tips)。",
+      "collocations": [
+        "helpful advice",
+        "extremely helpful"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "help- 幫助",
+        "-ful 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261224_025",
+      "word": "command",
+      "phonetic": "/kəˈmænd/",
+      "pos": "noun",
+      "meaning": [
+        "掌握",
+        "精通能力",
+        "指揮命令",
+        "下達命令(動詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Candidates for the overseas posting must demonstrate an excellent command of spoken English and Japanese.",
+        "zh": "角逐海外派駐職缺的應徵者必須展現優異的英語與日語精通運用能力 (command of a language)。"
+      },
+      "mnemonic": "command of English (精通英語) 是多益徵才人資條件中必考片語！",
+      "collocations": [
+        "good command of",
+        "command a high price"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "com- 共同",
+        "mand- 委託/命令"
+      ]
+    },
+    {
+      "id": "20261224_026",
+      "word": "attractive",
+      "phonetic": "/əˈtræktɪv/",
+      "pos": "adjective",
+      "meaning": [
+        "有吸引力的",
+        "誘人的",
+        "優渥的"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The firm offers highly attractive remuneration packages to recruit seasoned software system architects.",
+        "zh": "該公司提供極具吸引力且優渥的薪酬福利待遇 (attractive compensation)，以招攬經驗豐富的系統架構師。"
+      },
+      "mnemonic": "at- (朝向) + tract (拉引) + -ive -> 能把人吸過來的 -> 誘人的、吸引人的待遇。",
+      "collocations": [
+        "attractive offer",
+        "attractive salary"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ad- 朝向",
+        "tract- 拉/引",
+        "-ive 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261224_027",
+      "word": "sick",
+      "phonetic": "/sɪk/",
+      "pos": "adjective",
+      "meaning": [
+        "生病的",
+        "不舒服的"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A1"
+      ],
+      "example": {
+        "en": "Employees taking sick leave for more than two consecutive business days must present a doctor's certificate.",
+        "zh": "員工連續請病假 (sick leave) 超過兩個工作日以上者，必須出具醫師就醫證明。"
+      },
+      "mnemonic": "sick leave (病假) 是人資出勤福利必備用語。",
+      "collocations": [
+        "sick leave",
+        "call in sick"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_028",
+      "word": "impression",
+      "phonetic": "/ɪmˈpreʃn/",
+      "pos": "noun",
+      "meaning": [
+        "印象",
+        "觀感",
+        "效果"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Dressing in sharp professional business attire creates an impressive first impression with clients.",
+        "zh": "穿著俐落專業的商務正裝能在客戶心中建立起良好的第一印象 (first impression)。"
+      },
+      "mnemonic": "im- (進入) + press (壓印) + -ion -> 深深烙印在心頭的面貌 -> 印象 (make a good impression)。",
+      "collocations": [
+        "first impression",
+        "make an impression"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "im- 入",
+        "press- 壓",
+        "-ion 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261224_029",
+      "word": "unable",
+      "phonetic": "/ʌnˈeɪbl/",
+      "pos": "adjective",
+      "meaning": [
+        "無法的",
+        "不能的"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "We regret to inform you that we are currently unable to fulfill your bulk order due to stock shortages.",
+        "zh": "我們非常遺憾地通知您，由於庫存短缺，我們目前無法履約出貨您的批量大宗訂單 (unable to fulfill)。"
+      },
+      "mnemonic": "un- (不) + able (能夠) -> 無法做到某事 (unable to do)。",
+      "collocations": [
+        "unable to attend",
+        "unable to fulfill"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_030",
+      "word": "joke",
+      "phonetic": "/dʒoʊk/",
+      "pos": "noun",
+      "meaning": [
+        "玩笑",
+        "笑話",
+        "開玩笑(動詞)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The speaker opened the annual keynote address with an amusing joke to break the ice.",
+        "zh": "演講者在年度專題演講開場時講了一則逗趣的笑話以破冰打破冷場氣氛。"
+      },
+      "mnemonic": "tell a joke (說笑話) 或 break the ice with a joke (以笑話破冰)。",
+      "collocations": [
+        "tell a joke",
+        "crack a joke"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_031",
+      "word": "sky",
+      "phonetic": "/skaɪ/",
+      "pos": "noun",
+      "meaning": [
+        "天空",
+        "空中"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A1"
+      ],
+      "example": {
+        "en": "The city skyline view from the corporate penthouse boardroom is truly magnificent.",
+        "zh": "從企業頂樓董事會議室遠眺的城市天際線 (skyline) 景緻確實氣勢恢宏壯觀。"
+      },
+      "mnemonic": "city skyline (城市天際線) 常見於高級商務酒店或豪華辦公樓描述中。",
+      "collocations": [
+        "city skyline",
+        "blue sky"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_032",
+      "word": "column",
+      "phonetic": "/ˈkɑːləm/",
+      "pos": "noun",
+      "meaning": [
+        "專欄",
+        "直欄",
+        "柱子",
+        "列"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Our Chief Technology Officer writes a monthly opinion column for a leading business magazine.",
+        "zh": "我們的技術長每月為知名主流商業雜誌撰寫一篇觀點專欄文章 (opinion column)。"
+      },
+      "mnemonic": "opinion column (評論專欄) 或試算表中的 column (直欄，對應 row 橫列)。",
+      "collocations": [
+        "opinion column",
+        "spreadsheet column"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_033",
+      "word": "electronic",
+      "phonetic": "/ɪˌlekˈtrɑːnɪk/",
+      "pos": "adjective",
+      "meaning": [
+        "電子的",
+        "電子設備的"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "All official corporate records must be backed up securely in an encrypted electronic format.",
+        "zh": "所有正式企業營運檔案必須以加密電子格式 (electronic format) 進行安全備份。"
+      },
+      "mnemonic": "electron (電子) + -ic -> 電子形式的 (electronic signature, e-signature)。",
+      "collocations": [
+        "electronic signature",
+        "electronic format"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "electr- 琥珀/電",
+        "-ic 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261224_034",
+      "word": "impose",
+      "phonetic": "/ɪmˈpoʊz/",
+      "pos": "verb",
+      "meaning": [
+        "徵收",
+        "課徵",
+        "施加",
+        "強加"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The government intends to impose strict import quotas on foreign steel products.",
+        "zh": "政府意圖對外國鋼鐵產品實施課徵嚴格的進口配額限制 (impose quotas)。"
+      },
+      "mnemonic": "im- (在...之上) + pose (放置) -> 把負擔重擔壓在上方 -> 課稅、強加管制 (impose taxes/penalties)。",
+      "collocations": [
+        "impose tariffs",
+        "impose restrictions"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "im- 上",
+        "pos- 放置"
+      ]
+    },
+    {
+      "id": "20261224_035",
+      "word": "criminal",
+      "phonetic": "/ˈkrɪmɪnl/",
+      "pos": "adjective",
+      "meaning": [
+        "刑事的",
+        "犯罪的",
+        "罪犯(名詞)"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Corporate embezzlement and securities fraud can result in serious criminal charges.",
+        "zh": "企業內部挪用公款盜領與證券詐欺可能導致嚴重的刑事指控 (criminal charges)。"
+      },
+      "mnemonic": "crimin- (罪過) + -al -> 刑事犯罪的 (criminal offense/charges)。",
+      "collocations": [
+        "criminal charges",
+        "criminal record"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "crimin- 罪行",
+        "-al 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261224_036",
+      "word": "besides",
+      "phonetic": "/bɪˈsaɪdz/",
+      "pos": "preposition",
+      "meaning": [
+        "除...之外(還)",
+        "此外(副詞)"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Besides offering comprehensive health insurance, the enterprise provides matching retirement contributions.",
+        "zh": "除了提供全面的健康醫療保險之外 (besides offering)，該企業還提供同額提撥的退休金計畫。"
+      },
+      "mnemonic": "be- (在) + side (旁邊) + -s -> 在現有事物身旁再加上 -> 除了...之外還有。",
+      "collocations": [
+        "besides that",
+        "besides salary"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_037",
+      "word": "properly",
+      "phonetic": "/ˈprɑːpərli/",
+      "pos": "adverb",
+      "meaning": [
+        "正確地",
+        "適當地",
+        "妥善地"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Ensure that the factory machinery is properly calibrated prior to beginning daily manufacturing runs.",
+        "zh": "在展開每日生產排程之前，務必確保工廠機器設備已妥善完成校準校正 (properly calibrated)。"
+      },
+      "mnemonic": "proper (適當的) + -ly -> 妥善且正確無誤地 (properly maintained)。",
+      "collocations": [
+        "properly maintained",
+        "properly trained"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_038",
+      "word": "ancient",
+      "phonetic": "/ˈeɪnʃənt/",
+      "pos": "adjective",
+      "meaning": [
+        "古老的",
+        "年代久遠的"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The corporate incentive tour included an afternoon excursion to explore nearby ancient Roman ruins.",
+        "zh": "這趟企業員工獎勵旅遊包含下午前往參觀探索鄰近古羅馬歷史遺跡的短途行程。"
+      },
+      "mnemonic": "ante- (前/先) -> 年代極為久遠的古代歷史。",
+      "collocations": [
+        "ancient history",
+        "ancient architecture"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ante- 之前"
+      ]
+    },
+    {
+      "id": "20261224_039",
+      "word": "coast",
+      "phonetic": "/koʊst/",
+      "pos": "noun",
+      "meaning": [
+        "海岸",
+        "沿海地區",
+        "滑行(動詞)"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The logistics carrier operates daily freight cargo routes serving major shipping hubs along the east coast.",
+        "zh": "該物流承運商每日開行貨運航線，服務沿著東海岸各大主要海運貨運樞紐。"
+      },
+      "mnemonic": "east coast / west coast (東海岸/西海岸貨運航線)。",
+      "collocations": [
+        "along the coast",
+        "coast to coast"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261224_040",
+      "word": "ill",
+      "phonetic": "/ɪl/",
+      "pos": "adjective",
+      "meaning": [
+        "生病的",
+        "不健康的",
+        "不良的"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Employees who feel ill should consult a physician and refrain from coming into the office.",
+        "zh": "身體感到不適生病的員工應就醫諮詢，並避免進入辦公室以防傳染。"
+      },
+      "mnemonic": "fall ill (生病病倒) 或 ill effects (不良負面影響)。",
+      "collocations": [
+        "fall ill",
+        "ill effects"
+      ],
+      "reviewDates": [
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-23"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_001",
+      "word": "occasion",
+      "phonetic": "/əˈkeɪʒn/",
+      "pos": "noun",
+      "meaning": [
+        "場合",
+        "時機",
+        "重大盛事"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The company dinner dance provided an enjoyable occasion for employees to network socially.",
+        "zh": "公司餐宴舞會為員工提供了一個歡樂的社交交流場合。"
+      },
+      "mnemonic": "oc- (朝向) + cas (落下) -> 事情降臨之時 -> 場合、時機。",
+      "collocations": [
+        "formal occasion",
+        "on this occasion"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "oc- 朝向",
+        "cas- 落下/發生",
+        "-ion 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261218_002",
+      "word": "familiar",
+      "phonetic": "/fəˈmɪliər/",
+      "pos": "adjective",
+      "meaning": [
+        "熟悉的",
+        "常見的"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "New hires should become familiar with standard operating procedures outlined in the handbook.",
+        "zh": "新進員工應熟悉員工手冊中所列的標準作業程序。"
+      },
+      "mnemonic": "family (家庭) -> 像家人一樣熟悉的 -> 熟悉的。",
+      "collocations": [
+        "familiar with",
+        "familiar voice"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "famili- 家庭",
+        "-ar 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261218_003",
+      "word": "ignore",
+      "phonetic": "/ɪɡˈnɔːr/",
+      "pos": "verb",
+      "meaning": [
+        "忽視",
+        "不予理會"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Supervisors must not ignore machine malfunction alerts displayed on the diagnostic panel.",
+        "zh": "主管絕不可忽視診斷面板上顯示的機器故障警示。"
+      },
+      "mnemonic": "i- (不) + gnor (知道) -> 當作不知道 -> 忽視。",
+      "collocations": [
+        "ignore warnings",
+        "simply ignore"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "i- 不",
+        "gnor- 知道"
+      ]
+    },
+    {
+      "id": "20261218_004",
+      "word": "destroy",
+      "phonetic": "/dɪˈstrɔɪ/",
+      "pos": "verb",
+      "meaning": [
+        "銷毀",
+        "破壞",
+        "摧毀"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Confidential financial audits must be securely destroyed after the statutory seven-year retention period.",
+        "zh": "機密財務審計文件在法定七年保存期滿後必須安全銷毀。"
+      },
+      "mnemonic": "de- (向下/相反) + struct/stroy (建造) -> 反向建造 -> 破壞、銷毀。",
+      "collocations": [
+        "securely destroy",
+        "destroy records"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "de- 向下",
+        "stroy- 建造"
+      ]
+    },
+    {
+      "id": "20261218_005",
+      "word": "affair",
+      "phonetic": "/əˈfer/",
+      "pos": "noun",
+      "meaning": [
+        "事務",
+        "事件",
+        "業務"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The corporate affairs department handles communications with media and government regulators.",
+        "zh": "公共事務部門負責處理與媒體及政府監管機構的溝通事宜。"
+      },
+      "mnemonic": "a- (朝向) + fair (做) -> 該做的事情 -> 事務、公共事務 (public affairs)。",
+      "collocations": [
+        "corporate affairs",
+        "public affairs"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_006",
+      "word": "civil",
+      "phonetic": "/ˈsɪvl/",
+      "pos": "adjective",
+      "meaning": [
+        "民事的",
+        "公民的",
+        "土木的"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The engineering consortium hired a team of civil engineers to oversee bridge infrastructure renovation.",
+        "zh": "工程財團聘請了一隊土木工程師來監督橋樑基礎設施的翻新工程。"
+      },
+      "mnemonic": "civi- (公民/城市) -> 與市民、工程相關的 -> 土木工程 (civil engineering)。",
+      "collocations": [
+        "civil engineer",
+        "civil lawsuit"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "civ- 公民/城市",
+        "-il 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261218_007",
+      "word": "locate",
+      "phonetic": "/ˈloʊkeɪt/",
+      "pos": "verb",
+      "meaning": [
+        "找到",
+        "坐落於",
+        "確定位置"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The IT technician was able to locate the corrupted network cable within minutes.",
+        "zh": "資訊技術人員在幾分鐘內就找出了損壞的網路線。"
+      },
+      "mnemonic": "loc- (地方/位置) + -ate (動詞後綴) -> 找到地點、座落於。",
+      "collocations": [
+        "conveniently located",
+        "locate the problem"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "loc- 地方",
+        "-ate 動詞後綴"
+      ]
+    },
+    {
+      "id": "20261218_008",
+      "word": "citizen",
+      "phonetic": "/ˈsɪtɪzn/",
+      "pos": "noun",
+      "meaning": [
+        "公民",
+        "市民"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The public transit initiative was designed to offer local citizens affordable commuting options.",
+        "zh": "該大眾運輸倡議旨在為當地市民提供負擔得起的通勤選擇。"
+      },
+      "mnemonic": "city (城市) + -zen (居民) -> 城市居民、公民。",
+      "collocations": [
+        "senior citizen",
+        "local citizen"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "civ/cit- 城市/公民",
+        "-izen 人"
+      ]
+    },
+    {
+      "id": "20261218_009",
+      "word": "temperature",
+      "phonetic": "/ˈtemprətʃər/",
+      "pos": "noun",
+      "meaning": [
+        "溫度",
+        "氣溫"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Pharmaceutical vaccines must be stored in climate-controlled units at a constant low temperature.",
+        "zh": "醫藥疫苗必須存放在恆定低溫的溫控設備中。"
+      },
+      "mnemonic": "temper (調節/適度) + -ature (名詞後綴) -> 測量出的熱度水準 -> 溫度。",
+      "collocations": [
+        "room temperature",
+        "temperature control"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "temper- 適度/調節",
+        "-ature 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261218_010",
+      "word": "gold",
+      "phonetic": "/ɡoʊld/",
+      "pos": "noun",
+      "meaning": [
+        "黃金",
+        "金牌",
+        "金色的(形容詞)"
+      ],
+      "group": 1,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Frequent flyer club members holding gold status receive complimentary airport lounge privileges.",
+        "zh": "持有黃金會員資格的常客俱樂部會員享有免費使用機場貴賓室的禮遇。"
+      },
+      "mnemonic": "常指會員等級 (gold membership/status) 或金融貴金屬投資。",
+      "collocations": [
+        "gold member",
+        "gold standard"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_011",
+      "word": "domestic",
+      "phonetic": "/dəˈmestɪk/",
+      "pos": "adjective",
+      "meaning": [
+        "國內的",
+        "家庭的"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The regional airline added three additional daily domestic flights between Chicago and Detroit.",
+        "zh": "該區域航空公司在芝加哥與底特律之間新增了三個每日國內航班。"
+      },
+      "mnemonic": "dom- (家/統治) + -estic (形容詞後綴) -> 家內的、國內的。",
+      "collocations": [
+        "domestic flight",
+        "domestic market"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "dom- 家/統治",
+        "-estic 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261218_012",
+      "word": "load",
+      "phonetic": "/loʊd/",
+      "pos": "verb",
+      "meaning": [
+        "裝載",
+        "加載",
+        "負擔(名詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Logistics workers must load the refrigerated containers before the cargo train departs.",
+        "zh": "物流人員必須在貨運列車啟程前裝載好冷凍貨櫃。"
+      },
+      "mnemonic": "名詞負載、動詞裝載；多益電腦情境中亦可指 load data (加載資料)。",
+      "collocations": [
+        "load cargo",
+        "heavy load"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_013",
+      "word": "belief",
+      "phonetic": "/bɪˈliːf/",
+      "pos": "noun",
+      "meaning": [
+        "信念",
+        "信仰",
+        "確信"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Our corporate mission is grounded in the strong belief that sustainability drives innovation.",
+        "zh": "我們的企業使命立足於一項堅定信念：永續性是推動創新的源動力。"
+      },
+      "mnemonic": "believe (相信) 的名詞形式 -> 堅定抱持的理念。",
+      "collocations": [
+        "strong belief",
+        "contrary to popular belief"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_014",
+      "word": "troop",
+      "phonetic": "/truːp/",
+      "pos": "noun",
+      "meaning": [
+        "軍隊",
+        "部隊",
+        "成群結隊(動詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Volunteer troops from our corporate philanthropy program helped restore the local botanical garden.",
+        "zh": "來自我們企業慈善計畫的志工團隊協助修復了當地的植物園。"
+      },
+      "mnemonic": "原指部隊，商務職場引申為成群的行動隊伍、團隊。",
+      "collocations": [
+        "volunteer troops",
+        "troop in"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_015",
+      "word": "technical",
+      "phonetic": "/ˈteknɪkl/",
+      "pos": "adjective",
+      "meaning": [
+        "技術的",
+        "專業的",
+        "機械的"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Our dedicated technical support team offers twenty-four-seven assistance for software subscribers.",
+        "zh": "我們的專屬技術支援團隊為軟體訂閱用戶提供全天候二十四小時的協助。"
+      },
+      "mnemonic": "techn- (技能/工藝) + -ical (形容詞後綴) -> 專業技術的。",
+      "collocations": [
+        "technical support",
+        "technical specification"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "techn- 技能/技藝",
+        "-ical 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261218_016",
+      "word": "remind",
+      "phonetic": "/rɪˈmaɪnd/",
+      "pos": "verb",
+      "meaning": [
+        "提醒",
+        "使想起"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "This memo is to remind all project managers that budget revisions are due this Friday.",
+        "zh": "本備忘錄旨在提醒所有專案經理，預算修訂案須於本週五前繳交。"
+      },
+      "mnemonic": "re- (再) + mind (心思) -> 再次進入心思 -> 提醒某人。",
+      "collocations": [
+        "remind somebody to",
+        "gentle reminder"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "re- 再次",
+        "mind 心智/在意"
+      ]
+    },
+    {
+      "id": "20261218_017",
+      "word": "arrangement",
+      "phonetic": "/əˈreɪndʒmənt/",
+      "pos": "noun",
+      "meaning": [
+        "安排",
+        "準備工作",
+        "約定"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The executive administrative assistant finalized travel arrangements for the overseas trade delegation.",
+        "zh": "行政特助為海外貿易代表團敲定了最終的差旅安排。"
+      },
+      "mnemonic": "arrange (安排) + -ment (名詞後綴) -> 籌備安排好的事項。",
+      "collocations": [
+        "travel arrangements",
+        "make arrangements"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "range- 排列",
+        "-ment 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261218_018",
+      "word": "skin",
+      "phonetic": "/skɪn/",
+      "pos": "noun",
+      "meaning": [
+        "皮膚",
+        "外皮",
+        "外殼"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The cosmetics brand formulated a new moisturizing lotion specifically for sensitive skin.",
+        "zh": "該化妝品品牌專門針對敏感肌膚研發了一款全新保濕乳液。"
+      },
+      "mnemonic": "護膚品、化妝品與消費品零售常考單字 (skincare)。",
+      "collocations": [
+        "sensitive skin",
+        "skin care"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_019",
+      "word": "prison",
+      "phonetic": "/ˈprɪzn/",
+      "pos": "noun",
+      "meaning": [
+        "監獄",
+        "監禁"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "White-collar corporate fraud cases can lead to severe financial penalties and prison sentences.",
+        "zh": "白領企業詐欺案件可能導致嚴厲的財務罰款及有期徒刑判決。"
+      },
+      "mnemonic": "pris- (抓/逮) + -on (名詞) -> 關押被逮捕者的地方 -> 監獄。",
+      "collocations": [
+        "prison sentence",
+        "sent to prison"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "prehend/pris- 抓住"
+      ]
+    },
+    {
+      "id": "20261218_020",
+      "word": "switch",
+      "phonetic": "/swɪtʃ/",
+      "pos": "verb",
+      "meaning": [
+        "轉換",
+        "切換",
+        "開關(名詞)"
+      ],
+      "group": 2,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Many corporate enterprise clients decided to switch to renewable energy suppliers last year.",
+        "zh": "去年許多企業大客戶決定轉換改用再生能源供應商。"
+      },
+      "mnemonic": "名詞開關，動詞常考 switch to (切換至/轉用某服務)。",
+      "collocations": [
+        "switch to",
+        "light switch"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_021",
+      "word": "acquire",
+      "phonetic": "/əˈkwaɪər/",
+      "pos": "verb",
+      "meaning": [
+        "收購",
+        "獲得",
+        "購得"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The telecommunications giant plans to acquire a regional broadband provider to expand network coverage.",
+        "zh": "這家電信巨頭計劃收購一家地區性寬頻業者，以拓展網路覆蓋率。"
+      },
+      "mnemonic": "ac- (朝向) + quire (尋求/獲得) -> 努力取得 -> 商業收購 (M&A)。",
+      "collocations": [
+        "acquire a company",
+        "acquire skills"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "ac- 朝向",
+        "quir- 尋求/獲得"
+      ]
+    },
+    {
+      "id": "20261218_022",
+      "word": "corporate",
+      "phonetic": "/ˈkɔːrpərət/",
+      "pos": "adjective",
+      "meaning": [
+        "企業的",
+        "公司的",
+        "整體的"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The annual corporate retreat focuses on strategic team-building and leadership development.",
+        "zh": "年度企業研討會聚焦於策略性團隊建設與領導力培育。"
+      },
+      "mnemonic": "corpor- (肉體/團體) + -ate (形容詞後綴) -> 組織法人的 -> 企業的。",
+      "collocations": [
+        "corporate culture",
+        "corporate headquarters"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "corpor- 身體/團體",
+        "-ate 形容詞後綴"
+      ]
+    },
+    {
+      "id": "20261218_023",
+      "word": "fairly",
+      "phonetic": "/ˈferli/",
+      "pos": "adverb",
+      "meaning": [
+        "相當地",
+        "公平地",
+        "公正地"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Human resources ensures that all job candidates are evaluated fairly based on objective merits.",
+        "zh": "人資部門確保所有求職應徵者均根據客觀實力獲得公平評估。"
+      },
+      "mnemonic": "fair (公平的/相當的) + -ly (副詞後綴) -> 公平地、相當地。",
+      "collocations": [
+        "treated fairly",
+        "fairly common"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_024",
+      "word": "wood",
+      "phonetic": "/wʊd/",
+      "pos": "noun",
+      "meaning": [
+        "木材",
+        "木頭",
+        "樹林(複數)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "All executive conference tables are crafted from sustainably harvested solid oak wood.",
+        "zh": "所有高階主管會議桌皆採用以永續方式採伐的實心橡木精工打造。"
+      },
+      "mnemonic": "常用於辦公家具材質或建材採購清單中。",
+      "collocations": [
+        "solid wood",
+        "wood furniture"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_025",
+      "word": "participate",
+      "phonetic": "/pɑːrˈtɪsɪpeɪt/",
+      "pos": "verb",
+      "meaning": [
+        "參加",
+        "參與"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "All junior marketing associates are strongly encouraged to participate in the international webinar.",
+        "zh": "強烈鼓勵所有初階行銷人員參加這場國際線上研討會。"
+      },
+      "mnemonic": "part (部分) + cip (拿取) + -ate -> 分得一部分 -> 參與其中 (participate in)。",
+      "collocations": [
+        "participate in",
+        "actively participate"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "part- 部分",
+        "cip- 拿取",
+        "-ate 動詞後綴"
+      ]
+    },
+    {
+      "id": "20261218_026",
+      "word": "tough",
+      "phonetic": "/tʌf/",
+      "pos": "adjective",
+      "meaning": [
+        "艱難的",
+        "嚴格的",
+        "堅韌的"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "The trade negotiators faced tough challenges during final rounds of contract price discussions.",
+        "zh": "貿易談判代表在合約價格最終輪協商中面臨了艱鉅的挑戰。"
+      },
+      "mnemonic": "形容談判或局面堅硬、棘手 -> tough decision / tough negotiations。",
+      "collocations": [
+        "tough competition",
+        "tough decision"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_027",
+      "word": "tear",
+      "phonetic": "/ter/",
+      "pos": "verb",
+      "meaning": [
+        "撕裂",
+        "撕開",
+        "眼淚(名詞/tɪr/)"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Please tear along the perforated line to submit the return warranty registration voucher.",
+        "zh": "請沿著虛線撕下以寄回保固登記憑證。"
+      },
+      "mnemonic": "wear and tear (磨損消耗) 是多益合約租賃極高頻片語。",
+      "collocations": [
+        "wear and tear",
+        "tear down"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_028",
+      "word": "representative",
+      "phonetic": "/ˌreprɪˈzentətɪv/",
+      "pos": "noun",
+      "meaning": [
+        "代表",
+        "專員",
+        "代理人"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "An authorized sales representative will contact your purchasing manager within twenty-four hours.",
+        "zh": "獲授權的業務代表將在二十四小時內與您的採購經理聯繫。"
+      },
+      "mnemonic": "re- (再) + present (呈現) + -ative (人) -> 代表企業出面呈現的人 -> 代表。",
+      "collocations": [
+        "sales representative",
+        "customer service representative"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "re- 再次",
+        "sent/esse 存在",
+        "-ative 人/形容詞"
+      ]
+    },
+    {
+      "id": "20261218_029",
+      "word": "border",
+      "phonetic": "/ˈbɔːrdər/",
+      "pos": "noun",
+      "meaning": [
+        "邊界",
+        "國界",
+        "邊緣"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Freight shipments traveling across the national border must clear customs inspections promptly.",
+        "zh": "跨越國境的貨物運輸必須迅速完成海關清關查驗。"
+      },
+      "mnemonic": "cross-border (跨境) 是多益電商與物流熱門考點。",
+      "collocations": [
+        "cross-border trade",
+        "national border"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_030",
+      "word": "shake",
+      "phonetic": "/ʃeɪk/",
+      "pos": "verb",
+      "meaning": [
+        "握手",
+        "搖動",
+        "震動"
+      ],
+      "group": 3,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Both company chief executives paused to shake hands warmly before signing the partnership accord.",
+        "zh": "兩位企業執行長在簽署合作協議前停下握手致意。"
+      },
+      "mnemonic": "shake hands (握手) 是商務社交禮儀的核心動作。",
+      "collocations": [
+        "shake hands",
+        "shake up"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_031",
+      "word": "assessment",
+      "phonetic": "/əˈsesmənt/",
+      "pos": "noun",
+      "meaning": [
+        "評估",
+        "估價",
+        "考核"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Management commissioned an independent environmental impact assessment prior to site acquisition.",
+        "zh": "管理層在取得土地前，委託進行了一項獨立的環境影響評估。"
+      },
+      "mnemonic": "assess (評估) + -ment (名詞後綴) -> 評估、考評。",
+      "collocations": [
+        "performance assessment",
+        "risk assessment"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "as- 靠近",
+        "sess- 坐",
+        "-ment 名詞後綴"
+      ]
+    },
+    {
+      "id": "20261218_032",
+      "word": "shoe",
+      "phonetic": "/ʃuː/",
+      "pos": "noun",
+      "meaning": [
+        "鞋子"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A1"
+      ],
+      "example": {
+        "en": "Factory technicians must wear steel-toed safety shoes whenever operating heavy machinery.",
+        "zh": "工廠技術員在操作重型機械時，必須一律穿著鋼頭安全鞋。"
+      },
+      "mnemonic": "工安規定中常出現 safety shoes (安全防護鞋)。",
+      "collocations": [
+        "safety shoes",
+        "shoe store"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ]
+    },
+    {
+      "id": "20261218_033",
+      "word": "august",
+      "phonetic": "/ˈɔːɡəst/",
+      "pos": "noun",
+      "meaning": [
+        "八月",
+        "威嚴尊貴的(形容詞)"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Factory operations will be temporarily suspended in mid-August for equipment maintenance.",
+        "zh": "工廠營運將在八月中旬暫停以進行設備年度檢修。"
+      },
+      "mnemonic": "夏季休假與廠房年度歲修常見月份。",
+      "collocations": [
+        "late August",
+        "in August"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 보충어"
+      ]
+    },
+    {
+      "id": "20261218_034",
+      "word": "september",
+      "phonetic": "/sepˈtembər/",
+      "pos": "noun",
+      "meaning": [
+        "九月"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The university campus recruiting drive commences in early September each year.",
+        "zh": "校園招募徵才會於每年九月上旬正式展開。"
+      },
+      "mnemonic": "秋季開學與企業校園徵才核心月份。",
+      "collocations": [
+        "early September",
+        "in September"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 보충어"
+      ]
+    },
+    {
+      "id": "20261218_035",
+      "word": "october",
+      "phonetic": "/ɑːkˈtoʊbər/",
+      "pos": "noun",
+      "meaning": [
+        "十月"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The autumn industrial manufacturing summit takes place in late October.",
+        "zh": "秋季工業製造高峰會排定於十月下旬舉行。"
+      },
+      "mnemonic": "秋季商貿展覽與第四季規劃重要月份。",
+      "collocations": [
+        "in October",
+        "late October"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 보충어"
+      ]
+    },
+    {
+      "id": "20261218_036",
+      "word": "november",
+      "phonetic": "/noʊˈvembər/",
+      "pos": "noun",
+      "meaning": [
+        "十一月"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "Logistics warehouses prepare for substantial shipping surges starting in November.",
+        "zh": "物流發貨中心自十一月起便為龐大的出貨高峰做好準備。"
+      },
+      "mnemonic": "感恩節與黑五購物出貨旺季月份。",
+      "collocations": [
+        "early November",
+        "in November"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 보충어"
+      ]
+    },
+    {
+      "id": "20261218_037",
+      "word": "december",
+      "phonetic": "/dɪˈsembər/",
+      "pos": "noun",
+      "meaning": [
+        "十二月"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The corporate headquarters will remain closed for winter recess throughout late December.",
+        "zh": "企業總部將在十二月下旬期間休假關閉。"
+      },
+      "mnemonic": "年終結算與假期排程必備詞彙。",
+      "collocations": [
+        "end of December",
+        "in December"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 보충어"
+      ]
+    },
+    {
+      "id": "20261218_038",
+      "word": "studio",
+      "phonetic": "/ˈstuːdioʊ/",
+      "pos": "noun",
+      "meaning": [
+        "工作室",
+        "錄音室",
+        "單間公寓"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The graphic design agency leased a sunlit loft studio in the creative district.",
+        "zh": "該平面設計公司在創意園區租下了一間採光良好的閣樓工作室。"
+      },
+      "mnemonic": "stud- (熱情/學習) + -io -> 進行創作研究的工作室。",
+      "collocations": [
+        "design studio",
+        "recording studio"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "stud- 學習/熱心"
+      ]
+    },
+    {
+      "id": "20261218_039",
+      "word": "proper",
+      "phonetic": "/ˈprɑːpər/",
+      "pos": "adjective",
+      "meaning": [
+        "適當的",
+        "合宜的",
+        "合格的"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "B1"
+      ],
+      "example": {
+        "en": "Without proper authorization from the department director, expenditure requests will not be processed.",
+        "zh": "若無部門主管的正式適當授權，支出請款申請將不予受理。"
+      },
+      "mnemonic": "propr- (自己的/合宜的) -> 適當合規的。",
+      "collocations": [
+        "proper authorization",
+        "proper maintenance"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "propr- 專屬/合適"
+      ]
+    },
+    {
+      "id": "20261218_040",
+      "word": "relax",
+      "phonetic": "/rɪˈlæks/",
+      "pos": "verb",
+      "meaning": [
+        "放鬆",
+        "放寬",
+        "減輕"
+      ],
+      "group": 4,
+      "tags": [
+        "TOEIC",
+        "高頻單字",
+        "A2"
+      ],
+      "example": {
+        "en": "The resort offers a full-service wellness spa where business conference attendees can relax.",
+        "zh": "該度假村提供全方位服務的養生水療中心，供商務會議與會者放鬆身心。"
+      },
+      "mnemonic": "re- (再/鬆) + lax (鬆弛) -> 放鬆身心、放寬限制 (relax restrictions)。",
+      "collocations": [
+        "relax rules",
+        "place to relax"
+      ],
+      "reviewDates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-17"
+      ],
+      "sourceRefs": [
+        "Lexifold TOEIC",
+        "NGSL 1.2"
+      ],
+      "roots": [
+        "re- 再次",
+        "lax- 鬆弛"
+      ]
+    }
+  ]
+}
